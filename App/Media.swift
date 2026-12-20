@@ -28,10 +28,11 @@ struct PhotoView: View {
     var body: some View {
         // The photo only fills the space it is given, whatever its own shape.
         Color.clear.overlay {
-            if let i = image ?? Photos.cached(id, pixels) { Image(uiImage: i).resizable().scaledToFill() }
+            // Clipping hides the overflow of a filled photo but not its touch area, so the photo itself takes no touches.
+            if let i = image ?? Photos.cached(id, pixels) { Image(uiImage: i).resizable().scaledToFill().allowsHitTesting(false) }
             else { ZStack { habitat.gradient; Image(systemName: "bird.fill").font(.title2).foregroundStyle(.white.opacity(0.45)) } }
         }
-        .clipped().accessibilityHidden(true)
+        .clipped().contentShape(.rect).accessibilityHidden(true)
         .task(id: id) { image = await Photos.load(id, pixels) }
     }
 }

@@ -65,7 +65,8 @@ final class FlowTests: XCTestCase {
     func testPlacesOpenWithTheirBirds() { launch(); go("places"); tap("spot-kerkini"); see(app.staticTexts["Best months"]); shot("spot"); back(); tap("habitat-wetland"); shot("wetland") }
 
     func testChoosingACountryChangesTheBirds() {
-        launch(); see(id("choose-place")); id("choose-place").tap(); search("Portugal"); see(id("country-PT")); id("country-PT").tap()
+        launch(); see(id("choose-place")); id("choose-place").tap()
+        search("Portugal"); see(id("country-PT")); id("country-PT").tap()
         let chosen = app.descendants(matching: .any).matching(NSPredicate(format: "identifier == 'choose-place' AND label CONTAINS 'Portugal'")).firstMatch
         see(chosen)
     }

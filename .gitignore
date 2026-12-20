@@ -5,3 +5,6 @@ Config/Local.xcconfig
 *.xcodeproj/
 Config/Info/
 Config/*.entitlements
+
+# Built by tools/data (photos.db is over GitHub's 100 MB file limit)
+Data/*.db

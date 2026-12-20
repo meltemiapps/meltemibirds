@@ -12,6 +12,8 @@ final class Model {
     enum ForecastStatus { case idle, loading, failed }
 
     private(set) var state: AppState
+    /// The country list is shown from the root, so every page opens the same one.
+    var choosingPlace = false
     private(set) var saveFailed = false
     private(set) var forecastStatus = ForecastStatus.idle
     @ObservationIgnored private let store: Store

@@ -5,13 +5,12 @@ import SwiftUI
 
 struct TodayView: View {
     @Environment(Model.self) private var model
-    @State private var choosing = false
     @State private var around: [Species] = []
 
     var body: some View {
         let now = Model.now, state = model.state, bird = Library.birdOfTheDay(now, country: state.country), sun = SunClock(state.here)
         Page(title: "Meltemi Birds", habitat: bird?.habitat ?? .coast) {
-            Button { choosing = true } label: { Label(Lang.shared.country(state.country), systemImage: state.position == nil ? "globe.europe.africa.fill" : "location.fill") }
+            Button { model.choosingPlace = true } label: { Label(Lang.shared.country(state.country), systemImage: state.position == nil ? "globe.europe.africa.fill" : "location.fill") }
                 .buttonStyle(GlassButtonStyle()).accessibilityIdentifier("choose-place")
             if let bird { BirdOfTheDayCard(bird: bird) }
             LightCard(sun: sun, now: now)
@@ -43,7 +42,6 @@ struct TodayView: View {
             let f = Catalog.Filter(country: state.country, month: model.month), l = Lang.shared.code
             around = await Task.detached { Catalog.shared?.species(f, language: l, limit: 16) ?? [] }.value
         }
-        .sheet(isPresented: $choosing) { PlacePicker() }
     }
 }
 

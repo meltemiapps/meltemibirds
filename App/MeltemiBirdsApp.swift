@@ -60,6 +60,7 @@ struct RootView: View {
             }
         }
         .alert(L("Your changes could not be saved."), isPresented: .constant(model.saveFailed)) { Button(L("Try again")) { model.save() } }
+        .sheet(isPresented: Binding(get: { model.choosingPlace }, set: { model.choosingPlace = $0 })) { PlacePicker() }
         .onOpenURL(perform: open)
         .sensoryFeedback(.selection, trigger: tab) { _, _ in model.state.haptics }
     }

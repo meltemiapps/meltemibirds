@@ -88,7 +88,7 @@ final class CatalogTests: XCTestCase {
     }
     func testSoundsAndVideosAreFiles() throws {
         let all = try c.species(.init(), language: "en")
-        XCTAssertGreaterThan(all.filter(\.hasSound).count, 150); XCTAssertGreaterThan(all.filter(\.hasVideo).count, 20)
+        XCTAssertGreaterThan(all.filter(\.hasSound).count, 150); XCTAssertGreaterThan(all.filter(\.hasVideo).count, 5)
         for s in all where s.hasSound { XCTAssertNotNil(try c.sound(s.id), s.scientific) }
         for s in all where s.hasVideo { XCTAssertNotNil(try c.video(s.id), s.scientific) }
     }

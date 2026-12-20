@@ -57,9 +57,11 @@ def photos():
         f = out / f"{ids[s]}.webp"; c = pick(s, "photo")
         if f.exists() or not c or not c["thumb"]: return 0
         big = s in stories; u = c["thumb"]
+        if "/thumb/" not in u and c["w"] > 120 and "upload.wikimedia.org" in u:     # small photo: the largest standard thumbnail under its own width, as originals come slowly
+            p = u.split("?")[0].split("/commons/")[1]; u = f"https://upload.wikimedia.org/wikipedia/commons/thumb/{p}/{max([b for b in (120, 250, 330) if b < c['w']])}px-{p.rsplit('/', 1)[1]}"
         if big and c["w"] > 960: u = re.sub(r"/(lossy-page1-|lossless-page1-|page1-)?500px-", r"/\g<1>960px-" if "page1" in u else "/960px-", u)
         try:
-            time.sleep(.42 if "/thumb/" in u else 3)    # the picture servers allow about two a second
+            time.sleep(.42)    # the picture servers allow about two a second
             im = Image.open(io.BytesIO(get(u, accept="image/*", raw=True))).convert("RGB"); w = 900 if big else 480 if s in europe or s in spots else 360
             if im.width > w: im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
             if im.height > w * 1.4: im = im.crop((0, round(im.height * .08), im.width, round(im.height * .08) + round(w * 1.3)))
@@ -67,7 +69,7 @@ def photos():
         except Exception as e: print("photo", s, e, flush=True); return 0
     n = 0
     # Ready-made thumbnails come quickly. Small photos have none, and the server gives out original files only slowly, so they come last.
-    small = [s for s in first if (pick(s, "photo") or {}).get("thumb", "") and "/thumb/" not in pick(s, "photo")["thumb"]]; skip = set(small)
+    small = []; skip = set()
     for workers, part in ((1, [s for s in first if s not in skip]), (1, small)):
         with ThreadPoolExecutor(workers) as ex:
             for k, r in enumerate(ex.map(one, part)):
@@ -115,7 +117,7 @@ def sounds():
 def videos():
     out = D / "Media"; out.mkdir(exist_ok=True); n = 0
     pool = [s for s in todo if wd[s]["vid"] and pick(s, "video") and (s in europe or s in stories or s in spots)]; pool.sort(key=lambda s: (s not in stories, s not in spots, -seen.get(s, 0)))
-    for s in pool[:60]:
+    for s in pool[:40]:
         f = out / f"v{ids[s]}.mp4"; c = pick(s, "video")
         if f.exists(): n += 1; continue
         name = urllib.parse.unquote(c["page"].split("File:")[1])

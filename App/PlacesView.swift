@@ -35,13 +35,12 @@ struct WorldMap: View {
 
 struct PlacesView: View {
     @Environment(Model.self) private var model
-    @State private var choosing = false
     @State private var count = 0
 
     var body: some View {
         let state = model.state, here = Library.hotspots(in: state.country), near = Library.nearest(to: state.here).filter { h in !here.contains(h) }
         Page(title: L("Places"), habitat: here.first?.habitat ?? .coast) {
-            Button { choosing = true } label: { Label(Lang.shared.country(state.country), systemImage: "globe.europe.africa.fill") }.buttonStyle(GlassButtonStyle()).accessibilityIdentifier("places-country")
+            Button { model.choosingPlace = true } label: { Label(Lang.shared.country(state.country), systemImage: "globe.europe.africa.fill") }.buttonStyle(GlassButtonStyle()).accessibilityIdentifier("places-country")
             VStack(alignment: .leading, spacing: 12) {
                 WorldMap(tiers: [state.country: .regular], spots: Library.hotspots, focus: state.here).frame(height: 240)
                 NavigationLink(value: Route.list(.init(country: state.country), Lang.shared.country(state.country))) { Label(L("Species: \(Texts.number(count))"), systemImage: "bird.fill") }.font(.headline).accessibilityIdentifier("country-species")
@@ -62,7 +61,6 @@ struct PlacesView: View {
             GoodHabits()
         }
         .task(id: state.country) { let c = state.country; count = await Task.detached { Catalog.shared?.count(in: c) ?? 0 }.value }
-        .sheet(isPresented: $choosing) { PlacePicker() }
     }
     private func spots(_ title: String, _ list: [Hotspot]) -> some View {
         VStack(alignment: .leading, spacing: 12) {
