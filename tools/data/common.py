@@ -14,8 +14,8 @@ def get(url, params=None, data=None, accept="application/json", tries=7, raw=Fal
         except urllib.error.HTTPError as e:
             print("HTTP", e.code, url[:60], flush=True)
             if e.code in (400, 404, 410): raise
-            time.sleep(max(int(e.headers.get("Retry-After") or 0) if (e.headers.get("Retry-After") or "0").isdigit() else 0, 2 ** n))
-        except Exception as e: print(repr(e)[:90], url[:60], flush=True); time.sleep(2 ** n)
+            time.sleep(max(int(e.headers.get("Retry-After") or 0) if (e.headers.get("Retry-After") or "0").isdigit() else 0, min(60, 2 ** n)))
+        except Exception as e: print(repr(e)[:90], url[:60], flush=True); time.sleep(min(60, 2 ** n))
     raise RuntimeError("gave up on " + url[:200])
 def load(n): return json.loads((D / n).read_text())
 def save(n, v): (D / n).write_text(json.dumps(v, ensure_ascii=False))

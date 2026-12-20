@@ -24,10 +24,12 @@ final class FlowTests: XCTestCase {
         let row = id("go-\(section)")
         if app.tabBars.firstMatch.waitForExistence(timeout: 3) { app.tabBars.buttons.element(boundBy: sections.firstIndex(of: section)!).tap() }
         else {
-            if !row.waitForExistence(timeout: 3) { app.navigationBars.buttons.firstMatch.tap() }
+            if !row.waitForExistence(timeout: 3) { back() }
             see(row); row.tap()
         }
     }
+    /// On iPad the first button of the bars opens the sidebar, so the back button is looked up by its name.
+    private func back() { let b = app.buttons["BackButton"].firstMatch; (b.waitForExistence(timeout: 2) ? b : app.navigationBars.buttons.firstMatch).tap() }
     /// Scrolls until the element can be tapped, then taps it.
     private func tap(_ name: String, line: UInt = #line) {
         let e = id(name)
@@ -60,7 +62,7 @@ final class FlowTests: XCTestCase {
     }
     func testGroupsAndFilters() { launch(); go("birds"); see(id("species-count")); XCTAssertTrue(id("species-count").label.contains("11,227"), id("species-count").label); tap("group-owls"); see(id("list-count")); see(id("filters")); shot("owls") }
 
-    func testPlacesOpenWithTheirBirds() { launch(); go("places"); tap("spot-kerkini"); see(app.staticTexts["Best months"]); shot("spot"); app.navigationBars.buttons.firstMatch.tap(); tap("habitat-wetland"); shot("wetland") }
+    func testPlacesOpenWithTheirBirds() { launch(); go("places"); tap("spot-kerkini"); see(app.staticTexts["Best months"]); shot("spot"); back(); tap("habitat-wetland"); shot("wetland") }
 
     func testChoosingACountryChangesTheBirds() {
         launch(); see(id("choose-place")); id("choose-place").tap(); search("Portugal"); see(id("country-PT")); id("country-PT").tap()

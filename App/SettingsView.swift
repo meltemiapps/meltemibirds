@@ -16,11 +16,11 @@ struct SettingsView: View {
                         Text(L("Same as device")).tag(String?.none)
                         ForEach(Languages.supported, id: \.self) { Text(verbatim: Lang.ownName($0)).tag(Optional($0)) }
                     }
-                    .accessibilityIdentifier("language")
+                    .fixedSize().dynamicTypeSize(...DynamicTypeSize.accessibility1).accessibilityIdentifier("language")
                 }
                 FlexRow {
                     Text(L("If the device’s language is missing")).font(.subheadline); Spacer(minLength: 0)
-                    Picker(L("If the device’s language is missing"), selection: $lang.fallback) { Text(verbatim: "Ελληνικά").tag("el"); Text(verbatim: "English").tag("en") }.accessibilityIdentifier("fallback")
+                    Picker(L("If the device’s language is missing"), selection: $lang.fallback) { Text(verbatim: "Ελληνικά").tag("el"); Text(verbatim: "English").tag("en") }.fixedSize().dynamicTypeSize(...DynamicTypeSize.accessibility1).accessibilityIdentifier("fallback")
                 }
                 HStack {
                     Text(L("Haptics")).font(.subheadline); Spacer()

@@ -36,7 +36,7 @@ struct JournalView: View {
         Page(title: L("Journal"), habitat: .maquis) {
             VStack(alignment: .leading, spacing: 12) {
                 if let o = state.outing {
-                    FlexRow { Label(L("Outing"), systemImage: "figure.walk").font(.headline); Spacer(minLength: 0); Text(o.start + Date.now.timeIntervalSince(Model.now), style: .timer).font(.title3.bold().monospacedDigit()).lineLimit(1).minimumScaleFactor(0.6).frame(maxWidth: 130, alignment: .trailing).multilineTextAlignment(.trailing) }
+                    FlexRow { Label(L("Outing"), systemImage: "figure.walk").font(.headline); Spacer(minLength: 0); Text(o.start > Model.now ? o.start : o.start + Date.now.timeIntervalSince(Model.now), style: .timer).font(.title3.bold().monospacedDigit()).lineLimit(1).minimumScaleFactor(0.6).frame(maxWidth: 130, alignment: .trailing).multilineTextAlignment(.trailing) }
                     Text(L("Species: \(Texts.number(Set(state.outingSightings.map(\.species)).count))")).accessibilityIdentifier("outing-species")
                     Button { Outings.stop(model) } label: { Label(L("End the outing"), systemImage: "stop.fill") }.buttonStyle(GlassButtonStyle()).accessibilityIdentifier("outing-stop")
                 } else {

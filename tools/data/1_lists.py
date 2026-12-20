@@ -27,7 +27,7 @@ def fill(prop, k, f=lambda v: v):
     for q, v in ask("?v", f"?s wdt:{prop} ?v."):
         if q in items and f(v["v"]) not in items[q][k]: items[q][k].append(f(v["v"]))
 from urllib.parse import unquote
-last = lambda v: unquote(v.rsplit("/", 1)[1])
+last = lambda v: unquote(v.rsplit("/", 1)[-1])
 fill("P846", "gbif"); fill("P18", "img", last); fill("P51", "aud", last); fill("P10", "vid", last); fill("P141", "iucn", last)
 for l in LANGS:
     w = "no" if l == "nb" else l
@@ -50,4 +50,17 @@ out = {k: v for k, v in out.items() if k in known}; late = 0
 for s in sp:
     if s["sci"] not in out and (o := eng.get(key(s["names"]["en"]))): out[s["sci"]] = o; late += 1
 print(late, "found by their English name; still missing", sum(s["sci"] not in out for s in sp))
+# Some birds have a second item under the new scientific name, without an eBird ID. Their pictures and articles are added by that name.
+bare = [n for n in by if n not in out or not out[n]["img"]]; more = 0
+for part in chunks(bare, 400):
+    v = "VALUES ?n { " + " ".join(json.dumps(n) for n in part) + " } ?s wdt:P225 ?n."
+    r = lambda what, w: get("https://qlever.dev/api/wikidata", data={"query": PRE + f"SELECT {what} WHERE {{ {v} {w} }}"}, accept="application/sparql-results+json")["results"]["bindings"]
+    for prop, k in (("P18", "img"), ("P51", "aud"), ("P10", "vid"), ("P141", "iucn"), ("P846", "gbif")):
+        for b in r("?s ?n ?v", f"?s wdt:{prop} ?v."):
+            o = out.setdefault(b["n"]["value"], {"q": last(b["s"]["value"]), "name": b["n"]["value"], "n": 0, "labels": {}, "links": {}, "gbif": [], "img": [], "aud": [], "vid": [], "iucn": [], "common": {}}); x = last(b["v"]["value"])
+            if x not in o[k]: o[k].append(x); more += k == "img"
+    for b in r("?n ?t ?w", "?a schema:about ?s; schema:isPartOf ?w; schema:name ?t."):
+        l = b["w"]["value"].split("//")[1].split(".")[0]; l = "nb" if l == "no" else l
+        if "wikipedia" in b["w"]["value"] and l in LANGS and b["n"]["value"] in out: o = out[b["n"]["value"]]; o["n"] += l not in o["links"]; o["links"].setdefault(l, b["t"]["value"])
+print(more, "photos found under a second item")
 save("wikidata.json", out); save("species.json", sp); print(len(out), "matched;", sum(bool(o["img"]) for o in out.values()), "photos", sum(bool(o["vid"]) for o in out.values()), "videos", sum(bool(o["aud"]) for o in out.values()), "sounds")
