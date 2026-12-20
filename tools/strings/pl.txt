@@ -1,0 +1,156 @@
+Gatunki świata: %@, offline
+Na każdy dzień ptak z Twojego kraju i jego historia.
+O tym ptaku
+Wszystkie ptaki tego siedliska
+Dowolne siedlisko
+W Twojej okolicy w tym miesiącu
+Jesień: ptaki drapieżne, bociany i siewkowce lecą na zimowiska. Obserwuj cieśniny i laguny.
+Najlepsze światło
+Najlepsze światło teraz
+Najlepsze miesiące
+Ptak dnia
+Ptaki
+Ptaki znów żerują i lecą na noclegowiska. Obserwuj jeziora i trzcinowiska.
+Ptaki do wypatrywania
+Ptaki do wypatrywania w Twoim kraju w tym miesiącu.
+Ptaki z historią
+Wybrzeże
+Zimno. Ptaki potrzebują energii, więc ich nie płosz. Niezamarznięta woda przyciąga wiele z nich.
+Przyjdź w ciągu dwóch godzin przed przypływem, gdy siewkowce gromadzą się blisko brzegu.
+Status ochrony
+Kraje
+Kraj
+Odlicza czas do godzin, w których ptaki są najbardziej aktywne.
+Żurawie, chruściele i dropie
+Autorzy
+Krytycznie zagrożony
+Krukowate, dzierzby i wilgi
+Kukułki i turaki
+Poranny chór
+Usuń
+Pustynia
+Nie odtwarzaj głosów ptaków w terenie w sezonie lęgowym. To je wyczerpuje.
+Kaczki, gęsi i łabędzie
+Orły, jastrzębie i sokoły
+Zakończ wycieczkę
+Zagrożony
+Wieczorne światło
+Eksportuj jako tabelę (CSV)
+Wymarły
+Wymarły na wolności
+Rodzina
+Rodzina i status
+Ulubiony
+Ulubione
+Filtry
+Łuszczaki, trznadle i wróble
+Pierwszy opis
+Las
+Znalazłeś rannego ptaka? Trzymaj go w ciemności, cieple i spokoju, nie karm go i zadzwoń do ośrodka rehabilitacji dzikich zwierząt.
+Z Wikipedii, CC BY-SA 4.0, skrócone
+Wyrusz o świcie i obserwuj każdą wodę. Weź więcej wody, niż sądzisz, że potrzebujesz.
+Wychodzisz? Rozpocznij wycieczkę i licz ptaki na ekranie blokady.
+Dobre nawyki
+Dobre teraz
+Dobre miejsca w tym kraju
+Dobra pogoda dla ptaków. Przy słabym wietrze łatwo znaleźć małe ptaki śpiewające.
+Łąki i pola
+Perkozy i nury
+Grupa
+Mewy i rybitwy
+Siedlisko
+Siedliska
+Posłuchaj głosu
+Ulewny deszcz. Czatownia albo okno to dziś najlepsze miejsce.
+Czaple, bociany i pelikany
+Widziałem tego ptaka
+W sezonie
+Na Twojej liście życiowej
+Dziennik
+Zachowaj dystans. Jeśli ptak zmienia zachowanie, jesteś za blisko.
+Zimorodki, żołny i dudki
+Skowronki i jaskółki
+Najmniejszej troski
+Lista życiowa
+Nasłuchuj sów i lelków. Nie świeć na ptaki.
+Patrz w górę na stare dachy, w parkach i portach. Najspokojniej jest wcześnie w niedzielę.
+Mapa
+Makia i zarośla
+Południe
+Miesiące, w których jest notowany
+Przedpołudnie
+Góry
+Nazwa z polskimi znakami lub bez albo nazwa naukowa
+Nazwy w innych językach
+Bliski zagrożenia
+Najbliższe dobre miejsca
+Nigdy nie podawaj dokładnego miejsca gniazda ani rzadkiego ptaka lęgowego.
+Następne dobre światło
+Noc
+Lelki
+Bez kont, reklam, analityki i śledzenia. Miejsce, dziennik i ulubione zostają na Twoich urządzeniach.
+Nie znaleziono ptaków. Spróbuj z mniejszą liczbą filtrów.
+Nie ma jeszcze ptaków. Otwórz ptaka i stuknij „Widziałem tego ptaka”.
+Brak otwartych obserwacji: %@.
+Notowany często
+Otwórz w Mapach
+Otwarte morze
+Rząd
+Strusie, kiwi i ich krewni
+Wycieczka
+Sowy
+Papugi
+Kuropatwy i bażanty
+Pingwiny
+Zdjęcie
+Zdjęcia, dźwięki i filmy zmniejszono lub skrócono na potrzeby tej aplikacji.
+Gołębie i turkawki
+Miejsca
+Lód polarny
+Obecny w tym miesiącu
+Notowany rzadko
+Z obserwacjami: %@
+Notowany regularnie
+Ptaki spokrewnione
+Przeglądaj słupki i druty i trzymaj się ścieżki. Wiele ptaków gnieździ się tu na ziemi.
+Ptaki morskie
+Pokaż wszystkie
+Widziany ponownie
+Przelotny deszcz. Wyjdź, gdy tylko przestanie padać, bo ptaki wychodzą wtedy żerować.
+Małe ptaki odpoczywają. Szukaj szybujących drapieżników albo usiądź przy wodzie.
+Ptaki śpiewające tropików i południa
+Gatunki: %@
+Wiosna: ptaki wędrowne wracają, a samce śpiewają. Wyspy i przylądki mogą wypełnić się ptakami w jedną noc.
+Rozpocznij wycieczkę
+Zostań na groblach i korzystaj z czatowni. Ze słońcem za plecami zobaczysz kolory na wodzie.
+Nadal bardzo aktywne. Spróbuj w lasach, żywopłotach i na brzegach.
+Zatrzymaj
+Najpierw stań i słuchaj. Większość leśnych ptaków słychać, zanim się je zobaczy.
+Opowieść i historia
+Lato: rodzice karmią młode. Trzymaj się z dala od gniazd i kolonii.
+Jerzyki i kolibry
+Powiedz komuś, dokąd idziesz, sprawdź pogodę i szanuj obszary chronione.
+Najlepsza pora dnia. Ptaki śpiewają i żerują, zanim powietrze się ogrzeje.
+Listy krajów liczą otwarte obserwacje od 2000 roku. Brakujący ptak może tam jednak żyć, a miejsca z wieloma obserwatorami mają dłuższe listy.
+Siedlisko jest typowe dla danej rodziny ptaków. Poszczególne gatunki mogą się różnić.
+Tego tekstu nie ma jeszcze w Twoim języku, dlatego jest po angielsku.
+Gatunki zagrożone
+Drozdy, muchołówki i szpaki
+Sikory i pokrzewki
+Za mało danych
+Miasto i wieś
+Podróżuj z przewodnikiem, trzymaj się z dala od kolonii i nigdy nie zagradzaj ptakowi drogi do morza.
+Bardzo gorąco. Wyrusz o świcie, weź wodę i szukaj przy źródłach.
+Film
+Narażony
+Siewkowce
+Poczekaj na ciepłe powietrze przed południem, gdy orły i sępy zaczynają szybować. Pogoda szybko się zmienia.
+Idź powoli wzdłuż krzewów o świcie. Pokrzewki śpiewają na najwyższych gałązkach.
+Obserwuj z przylądka lub pokładu promu. Wiatr w stronę lądu przybliża ptaki morskie.
+Pogoda do obserwacji ptaków
+Mokradła
+Gdzie i kiedy
+Wietrznie. Szukaj po osłoniętej stronie wzgórz i żywopłotów, a na morze patrz z bezpiecznego miejsca.
+Zima: kaczki, gęsi i siewkowce gromadzą się na jeziorach i w deltach. Dni są krótkie, zacznij wcześnie.
+Dzięcioły i tukany
+Twój dziennik zostaje na Twoich urządzeniach. Nikt inny go nie przeczyta, chyba że go udostępnisz.

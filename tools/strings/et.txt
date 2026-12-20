@@ -1,0 +1,156 @@
+Maailma liigid: %@, ilma internetita
+Iga päeva jaoks üks teie maa lind koos oma looga.
+Sellest linnust
+Kõik selle elupaiga linnud
+Mis tahes elupaik
+Teie lähedal sel kuul
+Sügis: röövlinnud, toonekured ja kahlajad rändavad talvituskohtadesse. Jälgige väinu ja laguune.
+Parim valgus
+Parim valgus praegu
+Parimad kuud
+Päeva lind
+Linnud
+Linnud toituvad jälle ja lendavad ööbimiskohtadesse. Jälgige järvi ja roostikke.
+Linnud, mida otsida
+Linnud, mida sel kuul oma maal otsida.
+Linnud, millel on lugu
+Rannik
+Külm. Linnud vajavad oma energiat, ärge peletage neid lendu. Lahtine vesi meelitab paljusid.
+Tulge kahe tunni jooksul enne tõusu, kui kahlajad kogunevad kalda lähedale.
+Kaitsestaatus
+Riigid
+Riik
+Loeb aega tundideni, mil linnud on kõige aktiivsemad.
+Kured, ruiklased ja trapid
+Autorid
+Kriitilises seisundis
+Vareslased, õgijad ja peoleod
+Käod ja turakod
+Koidukoor
+Kustuta
+Kõrb
+Ärge mängige pesitsusajal õues linnuhääli. See kurnab linde.
+Pardid, haned ja luiged
+Kotkad, haukad ja pistrikud
+Lõpeta matk
+Ohustatud
+Õhtuvalgus
+Ekspordi tabelina (CSV)
+Välja surnud
+Looduses välja surnud
+Sugukond
+Sugukond ja staatus
+Lemmik
+Lemmikud
+Filtrid
+Vindid, tsiitsitajad ja varblased
+Esmakirjeldaja
+Mets
+Leidsite vigastatud linnu? Hoidke teda pimedas, soojas ja rahus, ärge söötke ning helistage metsloomade abikeskusesse.
+Vikipeediast, CC BY-SA 4.0, lühendatud
+Minge esimese valgusega ja jälgige iga veekogu. Võtke kaasa rohkem vett, kui arvate vaja olevat.
+Lähete välja? Alustage matka ja loendage linde lukustuskuval.
+Head tavad
+Praegu hea
+Head kohad selles riigis
+Linnuvaatluseks hea ilm. Nõrga tuulega on väikesi laululinde kerge leida.
+Niidud ja põllud
+Pütid ja kaurid
+Rühm
+Kajakad ja tiirud
+Elupaik
+Elupaigad
+Kuulake häält
+Tugev vihm. Täna on parim koht vaatlusvarje või aken.
+Haigrud, toonekured ja pelikanid
+Nägin seda lindu
+Hooajal
+Teie elunimekirjas
+Päevik
+Hoidke vahemaad. Kui lind muudab käitumist, olete liiga lähedal.
+Jäälinnud, mesilasenäpid ja vaenukägud
+Lõokesed ja pääsukesed
+Soodsas seisundis
+Elunimekiri
+Kuulake kakke ja öösorre. Ärge valgustage linde.
+Vaadake üles vanadele katustele, parkides ja sadamates. Vaikseim on pühapäeva varahommik.
+Kaart
+Makja ja võsastik
+Keskpäev
+Kuud, mil teda vaadeldakse
+Ennelõuna
+Mäed
+Nimi täpitähtedega või ilma või teaduslik nimi
+Nimed teistes keeltes
+Ohulähedane
+Lähimad head kohad
+Ärge kunagi avaldage pesa ega haruldase pesitseja täpset asukohta.
+Järgmine hea valgus
+Öö
+Öösorrid
+Ei kontosid, reklaame, analüütikat ega jälgimist. Teie koht, päevik ja lemmikud jäävad teie seadmetesse.
+Linde ei leitud. Proovige vähemate filtritega.
+Linde veel pole. Avage lind ja puudutage „Nägin seda lindu“.
+Avatud kirjeteta: %@.
+Sageli vaadeldud
+Ava Kaartides
+Avameri
+Selts
+Jaanalinnud, kiivid ja sugulased
+Matk
+Kakulised
+Papagoid
+Nurmkanad ja faasanid
+Pingviinid
+Foto
+Fotosid, helisid ja videoid on selle rakenduse jaoks vähendatud või lühendatud.
+Tuvid
+Kohad
+Polaarjää
+Kohal sel kuul
+Harva vaadeldud
+Vaatlustega: %@
+Regulaarselt vaadeldud
+Sugulaslinnud
+Uurige poste ja traate ning püsige rajal. Paljud linnud pesitsevad siin maapinnal.
+Merelinnud
+Näita kõiki
+Taas nähtud
+Hoovihmad. Minge välja kohe, kui vihm lakkab, sest siis tulevad linnud toituma.
+Väikesed linnud puhkavad. Otsige taevast tiirlevaid röövlinde või istuge vee äärde.
+Troopika ja lõuna laululinnud
+Liike: %@
+Kevad: rändlinnud naasevad ja isaslinnud laulavad. Saared ja neemed võivad ööga lindudest täituda.
+Alusta matka
+Püsige tammidel ja kasutage vaatlusvarjeid. Kui päike on selja taga, näete vee peal värve.
+Ikka veel väga aktiivsed. Proovige metsi, hekke ja kaldaid.
+Peata
+Kõigepealt peatuge ja kuulake. Enamikku metsalinde kuuleb enne, kui neid näeb.
+Lugu ja ajalugu
+Suvi: vanemad toidavad poegi. Hoidke pesadest ja kolooniatest eemale.
+Piiritajad ja koolibrid
+Öelge kellelegi, kuhu lähete, vaadake ilma ja austage kaitsealasid.
+Päeva parim aeg. Linnud laulavad ja toituvad enne, kui õhk soojeneb.
+Riikide nimekirjad loevad avatud kirjeid alates 2000. aastast. Puuduv lind võib seal siiski elada ja paljude vaatlejatega kohtadel on pikemad nimekirjad.
+Elupaik on linnusugukonnale tüüpiline. Üksikud liigid võivad erineda.
+Seda teksti teie keeles veel pole, seepärast on see inglise keeles.
+Ohustatud liigid
+Rästad, kärbsenäpid ja kuldnokad
+Tihased ja põõsalinnud
+Liiga vähe andmeid
+Linn ja küla
+Reisige giidiga, püsige kolooniatest kaugel ja ärge kunagi sulgege linnu teed mereni.
+Väga palav. Minge koidikul, võtke vett ja otsige allikate lähedalt.
+Video
+Ohualdis
+Kahlajad
+Oodake hilishommikust sooja õhku, mil kotkad ja raisakotkad hakkavad tiirlema. Ilm muutub kiiresti.
+Kõndige esimeses valguses aeglaselt põõsaste ääres. Põõsalinnud laulavad ülemistel okstel.
+Jälgige merd neemelt või praami tekilt. Maa poole puhuv tuul toob merelinnud lähemale.
+Linnuvaatlusilm
+Märgala
+Kus ja millal
+Tuuline. Otsige küngaste ja hekkide tuulevarjulist külge ning vaadake merd ohutust kohast.
+Talv: pardid, haned ja kahlajad kogunevad järvedele ja deltadesse. Päevad on lühikesed, alustage vara.
+Rähnid ja tuukanid
+Teie päevik jääb teie seadmetesse. Keegi teine ei saa seda lugeda, kui te seda ei jaga.

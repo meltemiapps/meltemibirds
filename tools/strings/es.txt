@@ -1,0 +1,156 @@
+%@ especies del mundo, sin conexión
+Un ave de tu país para cada día, con su historia.
+Sobre esta ave
+Todas las aves de este hábitat
+Cualquier hábitat
+Cerca de ti este mes
+Otoño: rapaces, cigüeñas y limícolas viajan a sus zonas de invierno. Observa los estrechos y las lagunas.
+Mejor luz
+La mejor luz, ahora
+Mejores meses
+Ave del día
+Aves
+Las aves vuelven a comer y vuelan a sus dormideros. Observa lagos y carrizales.
+Aves que buscar
+Aves que buscar en tu país este mes.
+Aves con historia
+Costa
+Frío. Las aves necesitan su energía, así que no las hagas volar. El agua sin helar atrae a muchas.
+Ven en las dos horas antes de la marea alta, cuando los limícolas se juntan cerca de la orilla.
+Estado de conservación
+Países
+País
+Cuenta atrás hasta las horas en que las aves están más activas.
+Grullas, rálidos y avutardas
+Créditos
+En peligro crítico
+Cuervos, alcaudones y oropéndolas
+Cucos y turacos
+Coro del alba
+Eliminar
+Desierto
+No reproduzcas cantos de aves al aire libre en época de cría. Las agota.
+Patos, gansos y cisnes
+Águilas, gavilanes y halcones
+Terminar la salida
+En peligro
+Luz de la tarde
+Exportar como tabla (CSV)
+Extinta
+Extinta en estado silvestre
+Familia
+Familia y estado
+Favorita
+Favoritas
+Filtros
+Pinzones, escribanos y gorriones
+Descrita por primera vez por
+Bosque
+¿Has encontrado un ave herida? Mantenla a oscuras, caliente y tranquila, no le des de comer y llama a un centro de recuperación de fauna.
+De Wikipedia, CC BY-SA 4.0, abreviado
+Ve con la primera luz y vigila cualquier punto de agua. Lleva más agua de la que crees necesitar.
+¿Vas a salir? Empieza una salida para contar aves en la pantalla bloqueada.
+Buenas costumbres
+Bueno ahora
+Buenos lugares en este país
+Buen tiempo para las aves. Con viento suave es fácil encontrar pájaros pequeños.
+Praderas y campos
+Somormujos y colimbos
+Grupo
+Gaviotas y charranes
+Hábitat
+Hábitats
+Escuchar su voz
+Lluvia fuerte. Un observatorio o una ventana es el mejor lugar hoy.
+Garzas, cigüeñas y pelícanos
+He visto esta ave
+De temporada
+En tu lista de vida
+Diario
+Mantén la distancia. Si un ave cambia lo que está haciendo, estás demasiado cerca.
+Martines pescadores, abejarucos y abubillas
+Alondras y golondrinas
+Preocupación menor
+Lista de vida
+Escucha a los búhos y los chotacabras. No alumbres a las aves.
+Mira hacia arriba en tejados viejos, parques y puertos. El domingo temprano es lo más tranquilo.
+Mapa
+Maquis y matorral
+Mediodía
+Meses en que se registra
+Mañana
+Montaña
+Nombre con o sin acentos, o nombre científico
+Nombres en otros idiomas
+Casi amenazada
+Buenos lugares más cercanos
+Nunca compartas el lugar exacto de un nido o de un ave rara que está criando.
+Próxima buena luz
+Noche
+Chotacabras
+Sin cuentas, sin anuncios, sin análisis y sin rastreo. Tu lugar, tu diario y tus favoritas se quedan en tus dispositivos.
+No se encontraron aves. Prueba con menos filtros.
+Todavía no hay aves. Abre un ave y toca «He visto esta ave».
+Sin registros abiertos: %@.
+Registrada a menudo
+Abrir en Mapas
+Mar abierto
+Orden
+Avestruces, kiwis y sus parientes
+Salida
+Búhos y lechuzas
+Loros
+Perdices y faisanes
+Pingüinos
+Foto
+Las fotos, los sonidos y los vídeos se han reducido o acortado para esta app.
+Palomas y tórtolas
+Lugares
+Hielo polar
+Presente este mes
+Registrada raras veces
+Con registros: %@
+Registrada con regularidad
+Aves emparentadas
+Revisa postes y cables, y no salgas del camino. Muchas aves crían aquí en el suelo.
+Aves marinas
+Ver todo
+Vista otra vez
+Chubascos. Sal en cuanto pare la lluvia, cuando las aves salen a comer.
+Los pájaros pequeños descansan. Busca rapaces en el cielo o siéntate cerca del agua.
+Pájaros cantores de los trópicos y del sur
+Especies: %@
+Primavera: vuelven las migratorias y cantan los machos. Islas y cabos pueden llenarse de aves en una noche.
+Empezar una salida
+Quédate en los diques y usa los observatorios. Con el sol a tu espalda verás los colores sobre el agua.
+Todavía muy activas. Prueba en bosques, setos y orillas.
+Parar
+Detente y escucha primero. La mayoría de las aves del bosque se oyen antes de verse.
+Historia y leyenda
+Verano: los padres alimentan a sus crías. Aléjate de nidos y colonias.
+Vencejos y colibríes
+Di a alguien adónde vas, mira el tiempo y respeta las zonas protegidas.
+El mejor momento del día. Las aves cantan y comen antes de que el aire se caliente.
+Las listas de países cuentan registros abiertos desde 2000. Un ave que falta puede vivir allí, y los lugares con muchos observadores tienen listas más largas.
+El hábitat es el típico de cada familia de aves. Algunas especies pueden ser distintas.
+Este texto aún no está en tu idioma, por eso se muestra en inglés.
+Especies amenazadas
+Zorzales, papamoscas y estorninos
+Carboneros y currucas
+Datos insuficientes
+Ciudad y pueblo
+Viaja con guía, quédate lejos de las colonias y nunca cierres a un ave el camino al mar.
+Mucho calor. Ve al amanecer, lleva agua y busca cerca de las fuentes.
+Vídeo
+Vulnerable
+Limícolas
+Espera al aire cálido de media mañana, cuando águilas y buitres empiezan a planear. El tiempo cambia rápido.
+Camina despacio junto a los arbustos con la primera luz. Las currucas cantan en las ramas más altas.
+Observa desde un cabo o la cubierta de un ferri. El viento hacia la costa acerca a las aves marinas.
+Tiempo para observar aves
+Humedal
+Dónde y cuándo
+Viento. Busca en el lado protegido de colinas y setos, y mira el mar desde un lugar seguro.
+Invierno: patos, gansos y limícolas se juntan en lagos y deltas. Los días son cortos, empieza temprano.
+Pájaros carpinteros y tucanes
+Tu diario se queda en tus dispositivos. Nadie más puede leerlo si no lo compartes.

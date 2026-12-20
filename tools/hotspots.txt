@@ -1,0 +1,64 @@
+kerkini|GR|41.21|23.14|wetland|1,2,4,5,11,12|Lake Kerkini|Λίμνη Κερκίνη|Pelecanus crispus,Phoenicopterus roseus,Ardea cinerea,Himantopus himantopus
+evros|GR|40.79|26.05|wetland|1,2,3,4,5,11,12|Evros Delta|Δέλτα Έβρου|Anser albifrons,Cygnus olor,Phoenicopterus roseus,Haliaeetus albicilla
+dadia|GR|41.13|26.22|forest|3,4,5,6,9|Dadia Forest|Δάσος Δαδιάς|Aegypius monachus,Gyps fulvus,Aquila chrysaetos,Ciconia nigra
+kalloni|GR|39.21|26.20|wetland|4,5,9|Kalloni salt pans, Lesvos|Αλυκές Καλλονής, Λέσβος|Phoenicopterus roseus,Himantopus himantopus,Recurvirostra avosetta,Merops apiaster
+achladeri|GR|39.17|26.29|forest|4,5,6|Achladeri pine wood, Lesvos|Πευκοδάσος Αχλαδερής, Λέσβος|Sitta krueperi,Jynx torquilla,Parus major
+prespa|GR|40.77|21.09|wetland|4,5,6,7|Prespa Lakes|Πρέσπες|Pelecanus crispus,Pelecanus onocrotalus,Microcarbo pygmaeus
+messolonghi|GR|38.33|21.35|wetland|1,2,4,5,9,11,12|Messolonghi Lagoon|Λιμνοθάλασσα Μεσολογγίου|Pelecanus crispus,Phoenicopterus roseus,Recurvirostra avosetta,Pandion haliaetus
+antikythera|GR|35.86|23.30|coast|4,5,8,9,10|Antikythera|Αντικύθηρα|Falco eleonorae,Pernis apivorus,Gulosus aristotelis
+lefkaori|GR|35.31|23.92|mountain|3,4,5,6,10|White Mountains, Crete|Λευκά Όρη, Κρήτη|Gypaetus barbatus,Gyps fulvus,Aquila chrysaetos,Pyrrhocorax graculus
+schinias|GR|38.15|24.03|wetland|3,4,5,9,10|Schinias, Attica|Σχινιάς, Αττική|Ardea cinerea,Alcedo atthis,Plegadis falcinellus
+hymettus|GR|37.96|23.81|maquis|3,4,5,10|Mount Hymettus, Athens|Υμηττός, Αθήνα|Curruca melanocephala,Athene noctua,Falco peregrinus
+akrotiri|CY|34.62|32.97|wetland|1,2,3,4,9,10,12|Akrotiri Salt Lake|Αλυκή Ακρωτηρίου|Phoenicopterus roseus,Grus grus,Falco eleonorae
+larnaca|CY|34.89|33.62|wetland|1,2,3,11,12|Larnaca Salt Lake|Αλυκή Λάρνακας|Phoenicopterus roseus,Recurvirostra avosetta,Himantopus himantopus
+troodos|CY|34.93|32.86|forest|4,5,6,7|Troodos Mountains|Τρόοδος|Oenanthe cypriaca,Curruca melanothorax,Loxia curvirostra
+minsmere|GB|52.25|1.62|wetland|4,5,6,9,10|Minsmere|Μίνσμιρ|Recurvirostra avosetta,Botaurus stellaris,Circus aeruginosus
+bempton|GB|54.15|-0.17|coast|4,5,6,7|Bempton Cliffs|Γκρεμοί Μπέμπτον|Morus bassanus,Fratercula arctica,Uria aalge
+poole|GB|50.69|-1.97|coast|1,2,10,11,12|Poole Harbour|Λιμάνι του Πουλ|Recurvirostra avosetta,Platalea leucorodia,Pandion haliaetus
+wexford|IE|52.36|-6.42|wetland|1,2,3,10,11,12|Wexford Slobs|Ουέξφορντ|Anser albifrons,Branta bernicla
+camargue|FR|43.52|4.56|wetland|1,4,5,6,9|Camargue|Καμάργκ|Phoenicopterus roseus,Merops apiaster,Himantopus himantopus
+somme|FR|50.22|1.58|coast|1,4,5,8,9,12|Bay of the Somme|Κόλπος του Σομ|Platalea leucorodia,Haematopus ostralegus,Recurvirostra avosetta
+donana|ES|37.00|-6.43|wetland|1,2,3,4,5,11,12|Doñana|Ντονιάνα|Phoenicopterus roseus,Aquila adalberti,Porphyrio porphyrio
+monfrague|ES|39.83|-6.05|mountain|2,3,4,5|Monfragüe|Μονφράγουε|Aegypius monachus,Gyps fulvus,Aquila adalberti,Ciconia nigra
+tarifa|ES|36.01|-5.60|coast|3,4,8,9,10|Tarifa, Strait of Gibraltar|Ταρίφα, Στενά του Γιβραλτάρ|Ciconia ciconia,Pernis apivorus,Milvus migrans
+ebro|ES|40.70|0.80|wetland|1,4,5,9,12|Ebro Delta|Δέλτα του Έβρου (Ισπανία)|Ichthyaetus audouinii,Phoenicopterus roseus,Plegadis falcinellus
+tagus|PT|38.85|-8.97|wetland|1,2,9,10,11,12|Tagus Estuary|Εκβολές του Τάγου|Limosa limosa,Phoenicopterus roseus,Recurvirostra avosetta
+orbetello|IT|42.44|11.21|wetland|1,2,4,5,11,12|Orbetello Lagoon|Λιμνοθάλασσα Ορμπετέλο|Phoenicopterus roseus,Burhinus oedicnemus,Himantopus himantopus
+podelta|IT|44.95|12.42|wetland|4,5,6,9,11|Po Delta|Δέλτα του Πάδου|Himantopus himantopus,Ardea purpurea,Plegadis falcinellus
+wadden|DE|54.50|8.80|coast|4,5,8,9,10|Wadden Sea|Θάλασσα Βάντεν|Calidris canutus,Haematopus ostralegus,Branta bernicla
+linum|DE|52.78|12.88|grassland|9,10,11|Linum crane fields|Γερανοί στο Λίνουμ|Grus grus,Anser albifrons,Haliaeetus albicilla
+texel|NL|53.08|4.80|coast|4,5,6,9,10|Texel|Τέξελ|Platalea leucorodia,Recurvirostra avosetta,Haematopus ostralegus
+zwin|BE|51.36|3.35|coast|4,5,9,10|Zwin|Ζβιν|Ciconia ciconia,Recurvirostra avosetta,Egretta garzetta
+skagen|DK|57.74|10.63|coast|3,4,5,9|Skagen|Σκάγκεν|Pernis apivorus,Grus grus,Buteo buteo
+falsterbo|SE|55.39|12.83|coast|8,9,10|Falsterbo|Φάλστερμπου|Pernis apivorus,Accipiter nisus,Buteo buteo
+hornborga|SE|58.32|13.55|wetland|3,4|Lake Hornborga|Λίμνη Χορνμπόργκα|Grus grus,Cygnus cygnus
+varanger|NO|70.37|31.10|coast|3,4,5,6,7|Varanger|Βαράνγκερ|Polysticta stelleri,Fratercula arctica,Sterna paradisaea
+hanko|FI|59.82|22.90|coast|4,5,9,10|Hanko Bird Station|Χάνκο|Somateria mollissima,Clangula hyemalis,Grus grus
+latrabjarg|IS|65.50|-24.53|coast|5,6,7|Látrabjarg|Λάτραμπιεργκ|Fratercula arctica,Uria aalge,Alca torda
+biebrza|PL|53.35|22.60|wetland|4,5,6|Biebrza Marshes|Βάλτοι Μπιέμπζα|Acrocephalus paludicola,Calidris pugnax,Clanga clanga
+hortobagy|HU|47.60|21.08|grassland|4,5,9,10|Hortobágy|Χόρτομπαγκ|Grus grus,Otis tarda,Coracias garrulus
+neusiedl|AT|47.77|16.80|wetland|4,5,6,9|Lake Neusiedl|Λίμνη Νόιζιντλ|Botaurus stellaris,Otis tarda,Panurus biarmicus
+fanel|CH|46.98|7.05|wetland|1,4,5,9,11|Fanel, Lake Neuchâtel|Φάνελ, Λίμνη Νεσατέλ|Alcedo atthis,Podiceps cristatus,Botaurus minutus
+trebon|CZ|49.00|14.77|wetland|3,4,5,9,10|Třeboň ponds|Λίμνες Τρέμπον|Haliaeetus albicilla,Alcedo atthis,Ciconia nigra
+danube|RO|45.10|29.50|wetland|4,5,6,9|Danube Delta|Δέλτα του Δούναβη|Pelecanus onocrotalus,Pelecanus crispus,Coracias garrulus
+burgas|BG|42.50|27.43|wetland|1,4,5,8,9|Burgas Lakes|Λίμνες του Μπουργκάς|Pelecanus onocrotalus,Ciconia ciconia,Himantopus himantopus
+kopacki|HR|45.60|18.80|wetland|4,5,6,9|Kopački Rit|Κοπάτσκι Ριτ|Haliaeetus albicilla,Ciconia nigra,Ardea purpurea
+skadar|ME|42.20|19.20|wetland|1,4,5,6,12|Lake Skadar|Λίμνη Σκόδρα|Pelecanus crispus,Microcarbo pygmaeus,Plegadis falcinellus
+secovlje|SI|45.48|13.60|wetland|4,5,9,10|Sečovlje salt pans|Αλυκές Σετσόβλιε|Himantopus himantopus,Egretta garzetta
+buskett|MT|35.86|14.40|maquis|4,5,9,10|Buskett and Dingli|Μπουσκέτ και Ντίνγκλι|Pernis apivorus,Monticola solitarius,Falco eleonorae
+matsalu|EE|58.75|23.60|wetland|4,5,9,10|Matsalu Bay|Κόλπος Ματσάλου|Branta leucopsis,Cygnus columbianus,Grus grus
+engure|LV|57.25|23.10|wetland|4,5,6|Lake Engure|Λίμνη Ένγκουρε|Botaurus stellaris,Circus aeruginosus
+nemunas|LT|55.30|21.20|wetland|3,4,5,9,10|Nemunas Delta|Δέλτα του Νέμαν|Haliaeetus albicilla,Acrocephalus paludicola
+bosphorus|TR|41.20|29.10|coast|3,4,8,9,10|Bosphorus hills|Λόφοι του Βοσπόρου|Ciconia ciconia,Clanga pomarina,Puffinus yelkouan
+gediz|TR|38.53|26.90|wetland|1,4,5,6,12|Gediz Delta|Δέλτα του Γκεντίζ|Phoenicopterus roseus,Pelecanus crispus,Himantopus himantopus
+hula|IL|33.10|35.61|wetland|1,2,3,10,11,12|Hula Valley|Κοιλάδα Χούλα|Grus grus,Pelecanus onocrotalus,Halcyon smyrnensis
+capemay|US|38.93|-74.96|coast|4,5,9,10,11|Cape May|Κέιπ Μέι|Pandion haliaetus,Accipiter striatus,Setophaga coronata
+everglades|US|25.39|-80.61|wetland|1,2,3,12|Everglades|Έβεργκλεϊντς|Anhinga anhinga,Platalea ajaja,Haliaeetus leucocephalus
+pelee|CA|41.96|-82.52|forest|5,9|Point Pelee|Πόιντ Πιλί|Setophaga petechia,Setophaga ruticilla
+pantanal|BR|-17.50|-57.20|wetland|7,8,9|Pantanal|Παντανάλ|Anodorhynchus hyacinthinus,Jabiru mycteria,Ramphastos toco
+kruger|ZA|-24.99|31.59|grassland|1,2,10,11,12|Kruger National Park|Εθνικό Πάρκο Κρούγκερ|Struthio camelus,Coracias caudatus,Sagittarius serpentarius
+naivasha|KE|-0.77|36.35|wetland|1,2,3,11,12|Lake Naivasha|Λίμνη Ναϊβάσα|Icthyophaga vocifer,Pelecanus onocrotalus
+bharatpur|IN|27.17|77.52|wetland|1,2,11,12|Keoladeo, Bharatpur|Κεολαντέο, Μπαρατπούρ|Pavo cristatus,Mycteria leucocephala,Antigone antigone
+kakadu|AU|-12.90|132.52|wetland|5,6,7,8,9|Kakadu|Κακάντου|Anseranas semipalmata,Ephippiorhynchus asiaticus
+tiritiri|NZ|-36.60|174.89|forest|9,10,11,12|Tiritiri Matangi|Τιριτίρι Ματάνγκι|Prosthemadera novaeseelandiae,Porphyrio hochstetteri
+izumi|JP|32.10|130.28|grassland|1,2,11,12|Izumi|Ίζουμι|Grus monacha,Antigone vipio

@@ -1,0 +1,156 @@
+A világ madárfajai: %@, internet nélkül
+Minden napra egy madár az országából, a történetével.
+Erről a madárról
+Az élőhely összes madara
+Bármely élőhely
+Önhöz közel ebben a hónapban
+Ősz: ragadozó madarak, gólyák és partimadarak vonulnak telelőhelyükre. Figyelje a tengerszorosokat és a lagúnákat.
+Legjobb fény
+Legjobb fény most
+Legjobb hónapok
+A nap madara
+Madarak
+A madarak újra táplálkoznak és éjszakázóhelyükre repülnek. Figyelje a tavakat és a nádasokat.
+Keresendő madarak
+Madarak, amelyeket ebben a hónapban kereshet az országában.
+Madarak történettel
+Tengerpart
+Hideg van. A madaraknak szükségük van az energiájukra, ne riassza fel őket. A be nem fagyott víz sokat vonz.
+Jöjjön a dagály előtti két órában, amikor a partimadarak a part közelében gyűlnek össze.
+Védelmi helyzet
+Országok
+Ország
+Visszaszámol azokig az órákig, amikor a madarak a legaktívabbak.
+Darvak, guvatok és túzokok
+Szerzők
+Súlyosan veszélyeztetett
+Varjak, gébicsek és sárgarigók
+Kakukkok és turákók
+Hajnali kórus
+Törlés
+Sivatag
+Költési időben ne játsszon le madárhangokat a szabadban. Kimeríti a madarakat.
+Récék, ludak és hattyúk
+Sasok, héják és sólymok
+Séta befejezése
+Veszélyeztetett
+Esti fény
+Exportálás táblázatként (CSV)
+Kihalt
+Vadon kihalt
+Család
+Család és állapot
+Kedvenc
+Kedvencek
+Szűrők
+Pintyek, sármányok és verebek
+Elsőként leírta
+Erdő
+Sérült madarat talált? Tartsa sötétben, melegben és nyugalomban, ne etesse, és hívjon vadállatmentő állomást.
+A Wikipédiából, CC BY-SA 4.0, rövidítve
+Induljon az első fénnyel, és figyeljen minden vizet. Vigyen több vizet, mint amennyit szükségesnek gondol.
+Kimegy a szabadba? Indítson sétát, és számolja a madarakat a zárolási képernyőn.
+Jó szokások
+Most jó
+Jó helyek ebben az országban
+Jó idő a madaraknak. Gyenge szélben könnyű megtalálni a kis énekesmadarakat.
+Rétek és szántók
+Vöcskök és búvárok
+Csoport
+Sirályok és csérek
+Élőhely
+Élőhelyek
+Hallgassa meg a hangját
+Erős eső. Ma a madárles vagy egy ablak a legjobb hely.
+Gémek, gólyák és pelikánok
+Láttam ezt a madarat
+Szezonban
+Az élete listáján
+Napló
+Tartson távolságot. Ha egy madár megváltoztatja a viselkedését, túl közel van.
+Jégmadarak, gyurgyalagok és búbos bankák
+Pacsirták és fecskék
+Nem fenyegetett
+Életlista
+Hallgassa a baglyokat és a lappantyúkat. Ne világítson a madarakra.
+Nézzen fel a régi tetőkre, a parkokban és kikötőkben. Vasárnap kora reggel a legcsendesebb.
+Térkép
+Macchia és bozótos
+Dél
+Hónapok, amikor megfigyelik
+Délelőtt
+Hegyvidék
+Név ékezettel vagy anélkül, vagy tudományos név
+Nevek más nyelveken
+Mérsékelten fenyegetett
+Legközelebbi jó helyek
+Soha ne ossza meg egy fészek vagy ritka költő madár pontos helyét.
+Következő jó fény
+Éjszaka
+Lappantyúk
+Nincs fiók, reklám, elemzés és követés. A helye, a naplója és a kedvencei az eszközein maradnak.
+Nincs találat. Próbálja kevesebb szűrővel.
+Még nincs madár. Nyisson meg egy madarat, és koppintson a „Láttam ezt a madarat” gombra.
+Nyílt adat nélkül: %@.
+Gyakran megfigyelik
+Megnyitás a Térképekben
+Nyílt tenger
+Rend
+Struccok, kivik és rokonaik
+Séta
+Baglyok
+Papagájok
+Foglyok és fácánok
+Pingvinek
+Fotó
+A fotókat, hangokat és videókat ehhez az apphoz kicsinyítettük vagy rövidítettük.
+Galambok és gerlék
+Helyek
+Sarki jég
+Jelen van ebben a hónapban
+Ritkán megfigyelik
+Megfigyelve: %@
+Rendszeresen megfigyelik
+Rokon madarak
+Nézze át az oszlopokat és drótokat, és maradjon az ösvényen. Sok madár itt a földön fészkel.
+Tengeri madarak
+Összes megjelenítése
+Újra láttam
+Záporok. Induljon, amint eláll az eső, mert a madarak ilyenkor jönnek elő táplálkozni.
+A kis madarak pihennek. Keressen az égen vitorlázó ragadozókat, vagy üljön le a víz mellé.
+A trópusok és a dél énekesmadarai
+Fajok: %@
+Tavasz: a vonuló madarak visszatérnek, a hímek énekelnek. A szigetek és fokok egy éjszaka alatt megtelhetnek madarakkal.
+Séta indítása
+Maradjon a töltéseken, és használja a madárleseket. Ha a nap a háta mögött van, látja a színeket a vízen.
+Még nagyon aktívak. Próbálja az erdőket, sövényeket és partokat.
+Leállítás
+Először álljon meg, és hallgatózzon. A legtöbb erdei madarat előbb hallani, mint látni.
+Történet és múlt
+Nyár: a szülők etetik a fiókáikat. Kerülje a fészkeket és telepeket.
+Sarlósfecskék és kolibrik
+Mondja el valakinek, hová megy, nézze meg az időjárást, és tartsa tiszteletben a védett területeket.
+A nap legjobb ideje. A madarak énekelnek és táplálkoznak, mielőtt felmelegszik a levegő.
+Az országlisták a 2000 óta rögzített nyílt adatokat számolják. Egy hiányzó madár attól még élhet ott, és ahol sok a megfigyelő, ott hosszabb a lista.
+Az élőhely az adott madárcsaládra jellemző. Egyes fajok eltérhetnek.
+Ez a szöveg még nincs meg az Ön nyelvén, ezért angolul jelenik meg.
+Veszélyeztetett fajok
+Rigók, légykapók és seregélyek
+Cinegék és poszáták
+Kevés adat
+Város és falu
+Utazzon vezetővel, maradjon távol a telepektől, és soha ne állja el egy madár útját a tengerhez.
+Nagyon meleg van. Induljon hajnalban, vigyen vizet, és keressen források közelében.
+Videó
+Sebezhető
+Partimadarak
+Várja meg a késő délelőtti meleg levegőt, amikor a sasok és keselyűk vitorlázni kezdenek. Az időjárás gyorsan változik.
+Sétáljon lassan a bokrok mentén az első fénynél. A poszáták a legfelső ágakról énekelnek.
+Figyeljen egy fokról vagy egy komp fedélzetéről. A part felé fújó szél közelebb hozza a tengeri madarakat.
+Idő a madármegfigyeléshez
+Vizes élőhely
+Hol és mikor
+Szeles idő. Keressen a dombok és sövények szélvédett oldalán, és a tengert biztonságos helyről nézze.
+Tél: récék, ludak és partimadarak gyűlnek össze a tavakon és deltákban. Rövidek a nappalok, kezdjen korán.
+Harkályok és tukánok
+A naplója az eszközein marad. Senki más nem olvashatja, hacsak meg nem osztja.

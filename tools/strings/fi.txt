@@ -1,0 +1,156 @@
+%@ maailman lajia, ilman verkkoa
+Joka päivälle oman maasi lintu ja sen tarina.
+Tietoa tästä linnusta
+Kaikki tämän elinympäristön linnut
+Mikä tahansa elinympäristö
+Lähelläsi tässä kuussa
+Syksy: petolinnut, haikarat ja kahlaajat muuttavat talvialueilleen. Tarkkaile salmia ja laguuneja.
+Paras valo
+Paras valo nyt
+Parhaat kuukaudet
+Päivän lintu
+Linnut
+Linnut ruokailevat taas ja lentävät yöpuulle. Tarkkaile järviä ja ruovikoita.
+Lintuja etsittäväksi
+Maasi lintuja, joita kannattaa etsiä tässä kuussa.
+Linnut, joilla on tarina
+Rannikko
+Kylmää. Linnut tarvitsevat energiansa, joten älä säikäytä niitä lentoon. Sula vesi houkuttelee monia.
+Tule kahden tunnin aikana ennen nousuveden huippua, kun kahlaajat kerääntyvät lähelle rantaa.
+Uhanalaisuus
+Maat
+Maa
+Laskee aikaa hetkiin, jolloin linnut ovat vilkkaimmillaan.
+Kurjet, rantakanat ja trapit
+Tekijät
+Äärimmäisen uhanalainen
+Varikset, lepinkäiset ja kuhankeittäjät
+Käet ja turakot
+Aamukuoro
+Poista
+Aavikko
+Älä soita linnunääniä ulkona pesimäaikaan. Se uuvuttaa linnut.
+Sorsat, hanhet ja joutsenet
+Kotkat, haukat ja jalohaukat
+Päätä retki
+Erittäin uhanalainen
+Iltavalo
+Vie taulukkona (CSV)
+Sukupuuttoon kuollut
+Luonnosta hävinnyt
+Heimo
+Heimo ja tila
+Suosikki
+Suosikit
+Suodattimet
+Peipot, sirkut ja varpuset
+Ensimmäinen kuvaaja
+Metsä
+Löysitkö loukkaantuneen linnun? Pidä se pimeässä, lämpimässä ja rauhassa, älä ruoki sitä ja soita villieläinhoitolaan.
+Wikipediasta, CC BY-SA 4.0, lyhennetty
+Lähde ensi valolla ja tarkkaile kaikkia vesipaikkoja. Ota enemmän vettä kuin uskot tarvitsevasi.
+Lähdössä ulos? Aloita retki ja laske lintuja lukitulla näytöllä.
+Hyvät tavat
+Hyvä nyt
+Hyviä paikkoja tässä maassa
+Hyvä lintusää. Heikossa tuulessa pienet laululinnut löytyvät helposti.
+Niityt ja pellot
+Uikut ja kuikat
+Ryhmä
+Lokit ja tiirat
+Elinympäristö
+Elinympäristöt
+Kuuntele ääntä
+Rankkasade. Piilokoju tai ikkuna on tänään paras paikka.
+Haikarat ja pelikaanit
+Näin tämän linnun
+Sesongissa
+Elämänlistallasi
+Päiväkirja
+Pidä etäisyyttä. Jos lintu muuttaa käytöstään, olet liian lähellä.
+Kuningaskalastajat, mehiläissyöjät ja harjalinnut
+Kiurut ja pääskyt
+Elinvoimainen
+Elämänlista
+Kuuntele pöllöjä ja kehrääjiä. Älä valaise lintuja.
+Katso ylös vanhoille katoille, puistoissa ja satamissa. Varhainen sunnuntaiaamu on hiljaisin.
+Kartta
+Makia ja pensaikko
+Keskipäivä
+Kuukaudet, jolloin lajia havaitaan
+Aamupäivä
+Vuoristo
+Nimi millä tahansa kirjoitusasulla tai tieteellinen nimi
+Nimet muilla kielillä
+Silmälläpidettävä
+Lähimmät hyvät paikat
+Älä koskaan kerro pesän tai harvinaisen pesimälinnun tarkkaa paikkaa.
+Seuraava hyvä valo
+Yö
+Kehrääjät
+Ei tilejä, ei mainoksia, ei analytiikkaa eikä seurantaa. Paikkasi, päiväkirjasi ja suosikkisi pysyvät laitteillasi.
+Lintuja ei löytynyt. Kokeile vähemmillä suodattimilla.
+Ei vielä lintuja. Avaa lintu ja napauta ”Näin tämän linnun”.
+Ei avoimia havaintoja: %@.
+Havaitaan usein
+Avaa Kartat-apissa
+Avomeri
+Lahko
+Strutsit, kiivit ja niiden sukulaiset
+Retki
+Pöllöt
+Papukaijat
+Peltopyyt ja fasaanit
+Pingviinit
+Kuva
+Kuvia, ääniä ja videoita on pienennetty tai lyhennetty tätä appia varten.
+Kyyhkyt
+Paikat
+Napajää
+Paikalla tässä kuussa
+Havaitaan harvoin
+Havaintoja: %@
+Havaitaan säännöllisesti
+Sukulaislinnut
+Katso aidantolppia ja johtoja ja pysy polulla. Moni lintu pesii täällä maassa.
+Merilinnut
+Näytä kaikki
+Nähty taas
+Sadekuuroja. Lähde ulos heti sateen lakattua, kun linnut tulevat ruokailemaan.
+Pikkulinnut lepäävät. Etsi taivaalta kaartelevia petolintuja tai istu veden äärelle.
+Tropiikin ja etelän laululinnut
+Lajeja: %@
+Kevät: muuttolinnut palaavat ja koiraat laulavat. Saaret ja niemet voivat täyttyä linnuista yhdessä yössä.
+Aloita retki
+Pysy penkereillä ja käytä piilokojuja. Pidä aurinko selän takana, niin näet värit vedellä.
+Yhä hyvin vilkasta. Kokeile metsiä, pensasaitoja ja rantoja.
+Lopeta
+Pysähdy ja kuuntele ensin. Useimmat metsälinnut kuulee ennen kuin ne näkee.
+Tarina ja historia
+Kesä: emot ruokkivat poikasiaan. Pysy kaukana pesistä ja yhdyskunnista.
+Kiitäjät ja kolibrit
+Kerro jollekin, minne menet, tarkista sää ja kunnioita suojelualueita.
+Päivän paras aika. Linnut laulavat ja ruokailevat ennen kuin ilma lämpenee.
+Maaluettelot laskevat avoimet havainnot vuodesta 2000. Puuttuva lintu voi silti elää siellä, ja paikoissa, joissa on paljon havainnoijia, on pidemmät luettelot.
+Elinympäristö on lintuheimolle tyypillinen. Yksittäiset lajit voivat poiketa siitä.
+Tätä tekstiä ei vielä ole kielelläsi, joten se näytetään englanniksi.
+Uhanalaiset lajit
+Rastaat, siepot ja kottaraiset
+Tiaiset ja kertut
+Liian vähän tietoa
+Kaupunki ja kylä
+Matkusta oppaan kanssa, pysy kaukana yhdyskunnista äläkä koskaan tuki linnun tietä merelle.
+Hyvin kuumaa. Lähde aamunkoitteessa, ota vettä ja etsi lähteiden läheltä.
+Video
+Vaarantunut
+Kahlaajat
+Odota aamupäivän lämmintä ilmaa, jolloin kotkat ja korppikotkat alkavat kaarrella. Sää muuttuu nopeasti.
+Kävele hitaasti pensaiden reunaa ensi valolla. Kertut laulavat ylimmillä oksilla.
+Tarkkaile niemeltä tai lautan kannelta. Rantaan päin puhaltava tuuli tuo merilinnut lähemmäs.
+Sää lintujen katseluun
+Kosteikko
+Missä ja milloin
+Tuulista. Etsi mäkien ja pensasaitojen suojapuolelta ja katso merta turvallisesta paikasta.
+Talvi: sorsat, hanhet ja kahlaajat kerääntyvät järville ja suistoihin. Päivät ovat lyhyitä, joten aloita ajoissa.
+Tikat ja tukaanit
+Päiväkirjasi pysyy laitteillasi. Kukaan muu ei voi lukea sitä, ellet jaa sitä.

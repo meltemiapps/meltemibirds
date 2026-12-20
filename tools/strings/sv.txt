@@ -1,0 +1,156 @@
+%@ arter i världen, offline
+En fågel från ditt land för varje dag, med sin berättelse.
+Om den här fågeln
+Alla fåglar i den här livsmiljön
+Alla livsmiljöer
+Nära dig den här månaden
+Höst: rovfåglar, storkar och vadare flyttar till sina vinterkvarter. Spana vid sund och laguner.
+Bästa ljuset
+Bästa ljuset nu
+Bästa månaderna
+Dagens fågel
+Fåglar
+Fåglarna äter igen och flyger till sina nattplatser. Spana vid sjöar och vassar.
+Fåglar att leta efter
+Fåglar att leta efter i ditt land den här månaden.
+Fåglar med berättelser
+Kust
+Kallt. Fåglarna behöver sin energi, så skräm inte upp dem. Öppet vatten lockar många.
+Kom de två timmarna före högvatten, när vadare samlas nära stranden.
+Bevarandestatus
+Länder
+Land
+Räknar ner till de timmar då fåglarna är mest aktiva.
+Tranor, rallar och trappar
+Upphovspersoner
+Akut hotad
+Kråkor, törnskator och gyllingar
+Gökar och turakoer
+Gryningskör
+Radera
+Öken
+Spela inte upp fågelläten utomhus under häckningstiden. Det tröttar ut fåglarna.
+Änder, gäss och svanar
+Örnar, hökar och falkar
+Avsluta turen
+Starkt hotad
+Kvällsljus
+Exportera som tabell (CSV)
+Utdöd
+Utdöd i det vilda
+Familj
+Familj och status
+Favorit
+Favoriter
+Filter
+Finkar, sparvar och gråsparvar
+Först beskriven av
+Skog
+Hittat en skadad fågel? Håll den mörkt, varmt och lugnt, mata den inte och ring en viltrehabilitering.
+Från Wikipedia, CC BY-SA 4.0, förkortat
+Gå ut i första ljuset och spana vid allt vatten. Ta med mer vatten än du tror att du behöver.
+Ska du ut? Starta en tur och räkna fåglar på låsskärmen.
+Goda vanor
+Bra nu
+Bra platser i det här landet
+Bra väder för fåglar. I svag vind är små sångfåglar lätta att hitta.
+Gräsmarker och åkrar
+Doppingar och lommar
+Grupp
+Måsar och tärnor
+Livsmiljö
+Livsmiljöer
+Hör dess läte
+Kraftigt regn. Ett gömsle eller ett fönster är bästa platsen i dag.
+Hägrar, storkar och pelikaner
+Jag såg den här fågeln
+I säsong
+På din livslista
+Dagbok
+Håll avstånd. Om en fågel ändrar vad den gör är du för nära.
+Kungsfiskare, biätare och härfåglar
+Lärkor och svalor
+Livskraftig
+Livslista
+Lyssna efter ugglor och nattskärror. Lys inte på fåglar.
+Titta upp mot gamla tak, i parker och hamnar. Tidig söndagsmorgon är lugnast.
+Karta
+Maki och buskmark
+Mitt på dagen
+Månader då den rapporteras
+Förmiddag
+Berg
+Namn med valfri stavning, eller vetenskapligt namn
+Namn på andra språk
+Nära hotad
+Närmaste bra platser
+Berätta aldrig exakt var ett bo eller en sällsynt häckfågel finns.
+Nästa bra ljus
+Natt
+Nattskärror
+Inga konton, ingen reklam, ingen analys och ingen spårning. Din plats, din dagbok och dina favoriter stannar på dina enheter.
+Inga fåglar hittades. Prova med färre filter.
+Inga fåglar än. Öppna en fågel och tryck på ”Jag såg den här fågeln”.
+Inga öppna observationer: %@.
+Rapporteras ofta
+Öppna i Kartor
+Öppet hav
+Ordning
+Strutsar, kivier och släktingar
+Tur
+Ugglor
+Papegojor
+Rapphöns och fasaner
+Pingviner
+Foto
+Foton, ljud och videor har förminskats eller kortats för den här appen.
+Duvor
+Platser
+Polaris
+Finns här den här månaden
+Rapporteras sällan
+Rapporterad: %@
+Rapporteras regelbundet
+Släktingar
+Spana av stolpar och ledningar och håll dig på stigen. Många fåglar häckar på marken här.
+Havsfåglar
+Visa alla
+Sedd igen
+Skurar. Gå ut så fort regnet slutar, då kommer fåglarna fram och äter.
+Småfåglar vilar. Spana uppåt efter kretsande rovfåglar eller sitt nära vatten.
+Sångfåglar från tropikerna och södern
+Arter: %@
+Vår: flyttfåglar återvänder och hanarna sjunger. Öar och uddar kan fyllas med fåglar på en natt.
+Starta en tur
+Håll dig på vallarna och använd gömslena. Ha solen i ryggen så ser du färgerna på vattnet.
+Fortfarande mycket aktiva. Prova skogar, häckar och stränder.
+Stopp
+Stanna och lyssna först. De flesta skogsfåglar hörs innan de syns.
+Berättelse och historia
+Sommar: föräldrarna matar sina ungar. Håll dig borta från bon och kolonier.
+Seglare och kolibrier
+Berätta för någon vart du går, kolla vädret och respektera skyddade områden.
+Dagens bästa tid. Fåglarna sjunger och äter innan luften blir varm.
+Landslistorna räknar öppna observationer sedan 2000. En fågel som saknas kan ändå leva där, och platser med många observatörer har längre listor.
+Livsmiljön är den typiska för varje fågelfamilj. Enskilda arter kan avvika.
+Texten finns ännu inte på ditt språk och visas därför på engelska.
+Hotade arter
+Trastar, flugsnappare och starar
+Mesar och sångare
+För lite data
+Stad och by
+Res med guide, håll dig långt från kolonier och spärra aldrig en fågels väg till havet.
+Mycket varmt. Gå ut i gryningen, ta med vatten och leta nära källor.
+Video
+Sårbar
+Vadare
+Vänta på varm luft senare på förmiddagen, när örnar och gamar börjar segla. Vädret ändras snabbt.
+Gå långsamt längs buskkanten i första ljuset. Sångare sjunger från de översta kvistarna.
+Spana från en udde eller ett färjedäck. Vind mot land för havsfåglarna närmare.
+Väder för fågelskådning
+Våtmark
+Var och när
+Blåsigt. Leta på läsidan av kullar och häckar och spana på havet från en säker plats.
+Vinter: änder, gäss och vadare samlas i sjöar och deltan. Dagarna är korta, så börja tidigt.
+Hackspettar och tukaner
+Din dagbok stannar på dina enheter. Ingen annan kan läsa den om du inte delar den.

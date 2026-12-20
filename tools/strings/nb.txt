@@ -1,0 +1,156 @@
+%@ arter i verden, uten nett
+En fugl fra landet ditt for hver dag, med historien dens.
+Om denne fuglen
+Alle fugler i dette leveområdet
+Alle leveområder
+Nær deg denne måneden
+Høst: rovfugler, storker og vadefugler trekker til vinterområdene. Følg med ved sund og laguner.
+Beste lys
+Beste lys nå
+Beste måneder
+Dagens fugl
+Fugler
+Fuglene spiser igjen og flyr til nattkvarteret. Følg med ved innsjøer og sivbelter.
+Fugler å se etter
+Fugler å se etter i landet ditt denne måneden.
+Fugler med historier
+Kyst
+Kaldt. Fuglene trenger energien sin, så ikke skrem dem opp. Åpent vann trekker til seg mange.
+Kom i de to timene før høyvann, når vadefugler samles nær stranden.
+Bevaringsstatus
+Land
+Land
+Teller ned til timene når fuglene er mest aktive.
+Traner, rikser og trapper
+Opphav
+Kritisk truet
+Kråker, varslere og piroler
+Gjøker og turakoer
+Morgenkor
+Slett
+Ørken
+Ikke spill av fuglelyder ute i hekketiden. Det sliter ut fuglene.
+Ender, gjess og svaner
+Ørner, hauker og falker
+Avslutt turen
+Sterkt truet
+Kveldslys
+Eksporter som tabell (CSV)
+Utdødd
+Utdødd i naturen
+Familie
+Familie og status
+Favoritt
+Favoritter
+Filtre
+Finker, buskspurver og spurver
+Først beskrevet av
+Skog
+Funnet en skadet fugl? Hold den mørkt, varmt og rolig, ikke gi den mat, og ring et mottak for ville dyr.
+Fra Wikipedia, CC BY-SA 4.0, forkortet
+Gå ut i det første lyset og følg med ved alt vann. Ta med mer vann enn du tror du trenger.
+Skal du ut? Start en tur og tell fugler på låseskjermen.
+Gode vaner
+Bra nå
+Gode steder i dette landet
+Godt vær for fugler. I svak vind er små sangfugler lette å finne.
+Gressmark og åkre
+Dykkere og lommer
+Gruppe
+Måker og terner
+Leveområde
+Leveområder
+Hør stemmen
+Kraftig regn. Et fugleskjul eller et vindu er det beste stedet i dag.
+Hegrer, storker og pelikaner
+Jeg så denne fuglen
+I sesong
+På livslisten din
+Dagbok
+Hold avstand. Hvis en fugl endrer det den gjør, er du for nær.
+Isfugler, bietere og hærfugler
+Lerker og svaler
+Livskraftig
+Livsliste
+Lytt etter ugler og nattravner. Ikke lys på fugler.
+Se opp mot gamle tak, i parker og havner. Tidlig søndag morgen er roligst.
+Kart
+Maki og kratt
+Midt på dagen
+Måneder når den blir registrert
+Formiddag
+Fjell
+Navn med valgfri stavemåte, eller vitenskapelig navn
+Navn på andre språk
+Nær truet
+Nærmeste gode steder
+Del aldri det nøyaktige stedet for et reir eller en sjelden hekkefugl.
+Neste gode lys
+Natt
+Nattravner
+Ingen kontoer, ingen reklame, ingen analyse og ingen sporing. Stedet, dagboken og favorittene dine blir på enhetene dine.
+Fant ingen fugler. Prøv færre filtre.
+Ingen fugler ennå. Åpne en fugl og trykk på «Jeg så denne fuglen».
+Ingen åpne registreringer: %@.
+Ofte registrert
+Åpne i Kart
+Åpent hav
+Orden
+Strutser, kivier og slektninger
+Tur
+Ugler
+Papegøyer
+Rapphøns og fasaner
+Pingviner
+Foto
+Bilder, lyder og videoer er gjort mindre eller kortere for denne appen.
+Duer
+Steder
+Polaris
+Til stede denne måneden
+Sjelden registrert
+Registrert: %@
+Jevnlig registrert
+Beslektede fugler
+Se på gjerdestolper og ledninger, og bli på stien. Mange fugler hekker på bakken her.
+Sjøfugler
+Vis alle
+Sett igjen
+Byger. Gå ut så snart regnet gir seg, når fuglene kommer frem for å spise.
+Småfugler hviler. Se opp etter seilende rovfugler, eller sett deg ved vann.
+Sangfugler fra tropene og sør
+Arter: %@
+Vår: trekkfugler kommer tilbake og hannene synger. Øyer og nes kan fylles med fugler over natten.
+Start en tur
+Hold deg på vollene og bruk fugleskjulene. Ha solen i ryggen for å se fargene på vannet.
+Fortsatt veldig aktive. Prøv skoger, hekker og vannkanter.
+Stopp
+Stopp og lytt først. De fleste skogsfugler høres før de ses.
+Fortelling og historie
+Sommer: foreldrene mater ungene. Hold deg unna reir og kolonier.
+Seilere og kolibrier
+Fortell noen hvor du går, sjekk været og respekter verneområder.
+Dagens beste tid. Fuglene synger og spiser før luften blir varm.
+Landlistene teller åpne registreringer siden 2000. En fugl som mangler kan likevel leve der, og steder med mange observatører har lengre lister.
+Leveområdet er det typiske for hver fuglefamilie. Enkelte arter kan avvike.
+Denne teksten finnes ikke på språket ditt ennå, så den vises på engelsk.
+Truede arter
+Troster, fluesnappere og stærer
+Meiser og sangere
+For lite data
+By og tettsted
+Reis med guide, hold god avstand til kolonier, og sperr aldri en fugls vei til sjøen.
+Svært varmt. Gå ut ved daggry, ta med vann og let nær kilder.
+Video
+Sårbar
+Vadefugler
+Vent på varm luft sent på formiddagen, når ørner og gribber begynner å seile. Været skifter fort.
+Gå sakte langs buskene i det første lyset. Sangere synger fra de øverste kvistene.
+Følg med fra et nes eller et fergedekk. Vind mot land bringer sjøfuglene nærmere.
+Vær for fuglekikking
+Våtmark
+Hvor og når
+Vind. Let på lesiden av åser og hekker, og se på sjøen fra et trygt sted.
+Vinter: ender, gjess og vadefugler samles i innsjøer og deltaer. Dagene er korte, så start tidlig.
+Hakkespetter og tukaner
+Dagboken blir på enhetene dine. Ingen andre kan lese den med mindre du deler den.

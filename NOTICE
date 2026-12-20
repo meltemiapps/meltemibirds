@@ -1,0 +1,20 @@
+Meltemi Birds
+Copyright (C) 2026 Meltemi Apps Ltd. Program code: GNU GPL version 3 or later, see LICENSE and COPYING.APPSTORE.md.
+
+The app bundles open data and media made by others. They keep their own licences:
+
+Bird names, order of species, breeding ranges and authorities
+  IOC World Bird List 15.2, Gill F, Donsker D & Rasmussen P (Eds), 2026. doi:10.14344/IOC.ML.15.2, https://www.worldbirdnames.org, CC BY 3.0
+Other names, conservation status and links between sources
+  Wikidata, https://www.wikidata.org, CC0 1.0
+Texts under "About this bird"
+  Wikipedia contributors, CC BY-SA 4.0. Shortened to the opening of each article. Every text links to its article, which lists the authors.
+Photos, sounds and videos
+  Wikimedia Commons. Only CC0, public domain, CC BY and CC BY-SA files are used. The author, licence and source page of each file are shown
+  on the page of the bird and kept in Data/birds.db, table "credit". They were resized, cropped or shortened.
+How often and when birds are recorded in each country
+  Derived from occurrence records at GBIF.org (CC0 1.0 and CC BY 4.0 records only, since 2000), https://www.gbif.org
+Country outlines
+  Natural Earth, public domain, https://www.naturalearthdata.com
+Weather forecast, only if the person turns it on
+  MET Norway, CC BY 4.0, https://api.met.no

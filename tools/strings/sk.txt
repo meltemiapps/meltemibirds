@@ -1,0 +1,156 @@
+Druhy sveta: %@, offline
+Na každý deň vták z vašej krajiny a jeho príbeh.
+O tomto vtákovi
+Všetky vtáky tohto prostredia
+Akékoľvek prostredie
+Vo vašom okolí tento mesiac
+Jeseň: dravce, bociany a bahniaky tiahnu na zimoviská. Sledujte prielivy a lagúny.
+Najlepšie svetlo
+Najlepšie svetlo teraz
+Najlepšie mesiace
+Vták dňa
+Vtáky
+Vtáky sa znova kŕmia a letia na nocoviská. Sledujte jazerá a trstiny.
+Vtáky na hľadanie
+Vtáky, ktoré môžete tento mesiac hľadať vo svojej krajine.
+Vtáky s príbehom
+Pobrežie
+Zima. Vtáky potrebujú energiu, neplašte ich. Nezamrznutá voda ich láka veľa.
+Príďte počas dvoch hodín pred prílivom, keď sa bahniaky zhromažďujú blízko brehu.
+Stupeň ohrozenia
+Krajiny
+Krajina
+Odpočítava čas do hodín, keď sú vtáky najaktívnejšie.
+Žeriavy, chriaštele a dropy
+Autori
+Kriticky ohrozený
+Krkavcovité, strakoše a vlhy
+Kukučky a turaká
+Ranný zbor
+Vymazať
+Púšť
+V čase hniezdenia neprehrávajte vonku vtáčie hlasy. Vtáky to vyčerpáva.
+Kačice, husi a labute
+Orly, jastraby a sokoly
+Ukončiť vychádzku
+Ohrozený
+Večerné svetlo
+Exportovať ako tabuľku (CSV)
+Vyhynutý
+Vyhynutý v prírode
+Čeľaď
+Čeľaď a stav
+Obľúbený
+Obľúbené
+Filtre
+Pinky, strnádky a vrabce
+Prvýkrát opísal
+Les
+Našli ste zraneného vtáka? Držte ho v tme, teple a pokoji, nekŕmte ho a zavolajte do rehabilitačnej stanice.
+Z Wikipédie, CC BY-SA 4.0, skrátené
+Vyrazte za prvého svetla a sledujte každú vodu. Vezmite si viac vody, než si myslíte, že potrebujete.
+Idete von? Začnite vychádzku a počítajte vtáky na zamknutej obrazovke.
+Dobré zvyky
+Teraz vhodné
+Dobré miesta v tejto krajine
+Dobré počasie pre vtáky. Za slabého vetra sa drobné spevavce hľadajú ľahko.
+Lúky a polia
+Potápky a potáplice
+Skupina
+Čajky a rybáre
+Prostredie
+Prostredia
+Vypočujte si hlas
+Silný dážď. Najlepším miestom je dnes pozorovateľňa alebo okno.
+Volavky, bociany a pelikány
+Videl(a) som tohto vtáka
+V sezóne
+Na vašom životnom zozname
+Denník
+Držte si odstup. Ak vták zmení správanie, ste príliš blízko.
+Rybáriky, včeláriky a dudky
+Škovránky a lastovičky
+Najmenej ohrozený
+Životný zoznam
+Počúvajte sovy a lelky. Nesvieťte na vtáky.
+Pozerajte sa hore na staré strechy, v parkoch a prístavoch. Najpokojnejšie je v nedeľu skoro ráno.
+Mapa
+Macchia a kroviny
+Poludnie
+Mesiace, keď je zaznamenávaný
+Dopoludnie
+Hory
+Názov s diakritikou aj bez nej alebo vedecký názov
+Názvy v iných jazykoch
+Takmer ohrozený
+Najbližšie dobré miesta
+Nikdy nezdieľajte presné miesto hniezda ani vzácneho hniezdiaceho vtáka.
+Ďalšie dobré svetlo
+Noc
+Lelky
+Žiadne účty, reklamy, analytika ani sledovanie. Vaše miesto, denník a obľúbené zostávajú vo vašich zariadeniach.
+Nenašli sa žiadne vtáky. Skúste menej filtrov.
+Zatiaľ žiadne vtáky. Otvorte vtáka a klepnite na „Videl(a) som tohto vtáka“.
+Bez otvorených záznamov: %@.
+Zaznamenávaný často
+Otvoriť v Mapách
+Otvorené more
+Rad
+Pštrosy, kivi a príbuzní
+Vychádzka
+Sovy
+Papagáje
+Jarabice a bažanty
+Tučniaky
+Fotka
+Fotky, zvuky a videá boli pre túto aplikáciu zmenšené alebo skrátené.
+Holuby a hrdličky
+Miesta
+Polárny ľad
+Prítomný tento mesiac
+Zaznamenávaný zriedka
+So záznamami: %@
+Zaznamenávaný pravidelne
+Príbuzné vtáky
+Prezerajte stĺpiky a drôty a zostaňte na ceste. Veľa vtákov tu hniezdi na zemi.
+Morské vtáky
+Zobraziť všetko
+Videný znova
+Prehánky. Vyjdite, len čo prestane pršať, lebo vtáky vtedy idú za potravou.
+Malé vtáky odpočívajú. Hľadajte plachtiace dravce alebo si sadnite k vode.
+Spevavce trópov a juhu
+Druhy: %@
+Jar: sťahovavé vtáky sa vracajú a samce spievajú. Ostrovy a mysy sa môžu cez noc zaplniť vtákmi.
+Začať vychádzku
+Zostaňte na hrádzach a využite pozorovateľne. So slnkom za chrbtom uvidíte farby na vode.
+Stále veľmi aktívne. Skúste lesy, živé ploty a brehy.
+Zastaviť
+Najprv sa zastavte a počúvajte. Väčšinu lesných vtákov budete počuť skôr, než ich uvidíte.
+Príbeh a história
+Leto: rodičia kŕmia mláďatá. Držte sa ďalej od hniezd a kolónií.
+Dážďovníky a kolibríky
+Povedzte niekomu, kam idete, skontrolujte počasie a rešpektujte chránené územia.
+Najlepšia časť dňa. Vtáky spievajú a kŕmia sa, kým sa vzduch neohreje.
+Zoznamy krajín počítajú otvorené záznamy od roku 2000. Chýbajúci vták tam aj tak môže žiť a miesta s mnohými pozorovateľmi majú dlhšie zoznamy.
+Prostredie je typické pre danú čeľaď vtákov. Jednotlivé druhy sa môžu líšiť.
+Tento text zatiaľ nie je vo vašom jazyku, preto sa zobrazuje po anglicky.
+Ohrozené druhy
+Drozdy, muchárovité a škorce
+Sýkorky a penice
+Nedostatok údajov
+Mesto a dedina
+Cestujte so sprievodcom, držte sa ďaleko od kolónií a nikdy vtákovi neblokujte cestu k moru.
+Veľmi horúco. Vyrazte na úsvite, vezmite si vodu a hľadajte pri prameňoch.
+Video
+Zraniteľný
+Bahniaky
+Počkajte na teplý vzduch neskoro dopoludnia, keď orly a supy začínajú plachtiť. Počasie sa rýchlo mení.
+Kráčajte pomaly popri kríkoch za prvého svetla. Penice spievajú z najvyšších konárikov.
+Sledujte more z mysu alebo z paluby trajektu. Vietor k pevnine privádza morské vtáky bližšie.
+Počasie na pozorovanie vtákov
+Mokraď
+Kde a kedy
+Veterno. Hľadajte na záveternej strane kopcov a živých plotov a more sledujte z bezpečného miesta.
+Zima: kačice, husi a bahniaky sa zhromažďujú na jazerách a v deltách. Dni sú krátke, začnite skoro.
+Ďatle a tukany
+Váš denník zostáva vo vašich zariadeniach. Nikto iný ho neprečíta, pokiaľ ho nezdieľate.

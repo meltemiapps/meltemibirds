@@ -1,0 +1,156 @@
+Rhywogaethau’r byd: %@, all-lein
+Aderyn o’ch gwlad ar gyfer pob dydd, gyda’i stori.
+Am yr aderyn hwn
+Holl adar y cynefin hwn
+Unrhyw gynefin
+Yn agos atoch y mis hwn
+Hydref: mae adar ysglyfaethus, ciconiaid a rhydwyr yn mudo i’w cartrefi gaeaf. Gwyliwch gulfannau a morlynnoedd.
+Golau gorau
+Y golau gorau nawr
+Misoedd gorau
+Aderyn y dydd
+Adar
+Mae adar yn bwyta eto ac yn hedfan i’w clwydi. Gwyliwch lynnoedd a gwelyau cyrs.
+Adar i chwilio amdanynt
+Adar i chwilio amdanynt yn eich gwlad y mis hwn.
+Adar â straeon
+Arfordir
+Oer. Mae ar adar angen eu hegni, felly peidiwch â’u codi. Mae dŵr heb rewi yn denu llawer.
+Dewch yn y ddwy awr cyn y penllanw, pan fydd rhydwyr yn casglu ger y lan.
+Statws cadwraeth
+Gwledydd
+Gwlad
+Yn cyfrif i lawr i’r oriau pan fydd adar ar eu prysuraf.
+Garanod, rhegennod a cheiliogod gwaun
+Credydau
+Mewn perygl difrifol
+Brain, cigyddion ac eurynnod
+Cogau a thwracoaid
+Côr y wawr
+Dileu
+Anialwch
+Peidiwch â chwarae galwadau adar yn yr awyr agored yn y tymor nythu. Mae’n blino’r adar.
+Hwyaid, gwyddau ac elyrch
+Eryrod, gweilch a hebogiaid
+Gorffen y daith
+Mewn perygl
+Golau’r hwyr
+Allforio fel tabl (CSV)
+Wedi diflannu
+Wedi diflannu o’r gwyllt
+Teulu
+Teulu a statws
+Ffefryn
+Ffefrynnau
+Hidlwyr
+Pincod, breision ac adar y to
+Disgrifiwyd gyntaf gan
+Coedwig
+Wedi dod o hyd i aderyn wedi’i anafu? Cadwch ef mewn lle tywyll, cynnes a thawel, peidiwch â’i fwydo a ffoniwch ganolfan achub bywyd gwyllt.
+O Wicipedia, CC BY-SA 4.0, wedi’i fyrhau
+Ewch gyda’r golau cyntaf a gwyliwch unrhyw ddŵr. Ewch â mwy o ddŵr nag yr ydych yn meddwl sydd ei angen.
+Mynd allan? Dechreuwch daith a chyfrwch adar ar y sgrin glo.
+Arferion da
+Da nawr
+Lleoedd da yn y wlad hon
+Tywydd da i adar. Mewn gwynt ysgafn mae’n hawdd dod o hyd i adar cân bach.
+Glaswelltir a chaeau
+Gwyachod a throchyddion
+Grŵp
+Gwylanod a môr-wenoliaid
+Cynefin
+Cynefinoedd
+Clywch ei lais
+Glaw trwm. Cuddfan neu ffenestr yw’r lle gorau heddiw.
+Crehyrod, ciconiaid a phelicanod
+Gwelais yr aderyn hwn
+Yn ei dymor
+Ar eich rhestr oes
+Dyddiadur
+Cadwch eich pellter. Os bydd aderyn yn newid ei ymddygiad, rydych yn rhy agos.
+Gleision y dorlan, gwybedogion y gwenyn a chopogion
+Ehedyddion a gwenoliaid
+Lleiaf o bryder
+Rhestr oes
+Gwrandewch am dylluanod a throellwyr. Peidiwch â goleuo adar.
+Edrychwch i fyny ar hen doeau, mewn parciau a phorthladdoedd. Bore Sul cynnar yw’r tawelaf.
+Map
+Maquis a phrysgwydd
+Canol dydd
+Misoedd pan gaiff ei gofnodi
+Bore
+Mynydd
+Enw gydag acenion neu hebddynt, neu enw gwyddonol
+Enwau mewn ieithoedd eraill
+Bron dan fygythiad
+Y lleoedd da agosaf
+Peidiwch byth â rhannu union leoliad nyth neu aderyn prin sy’n nythu.
+Y golau da nesaf
+Nos
+Troellwyr
+Dim cyfrifon, dim hysbysebion, dim dadansoddi a dim tracio. Mae’ch lle, eich dyddiadur a’ch ffefrynnau yn aros ar eich dyfeisiau.
+Ni chafwyd hyd i adar. Rhowch gynnig ar lai o hidlwyr.
+Dim adar eto. Agorwch aderyn a thapiwch “Gwelais yr aderyn hwn”.
+Heb gofnodion agored: %@.
+Cofnodir yn aml
+Agor yn Mapiau
+Môr agored
+Urdd
+Estrysiaid, ciwïod a’u perthnasau
+Taith
+Tylluanod
+Parotiaid
+Petris a ffesantod
+Pengwiniaid
+Llun
+Mae’r lluniau, y synau a’r fideos wedi’u gwneud yn llai neu’n fyrrach ar gyfer yr ap hwn.
+Colomennod a thurturod
+Lleoedd
+Iâ pegynol
+Yn bresennol y mis hwn
+Anaml y’i cofnodir
+Gyda chofnodion: %@
+Cofnodir yn rheolaidd
+Adar perthynol
+Edrychwch ar byst a gwifrau ac arhoswch ar y llwybr. Mae llawer o adar yn nythu ar y ddaear yma.
+Adar môr
+Gweld y cyfan
+Gwelwyd eto
+Cawodydd. Ewch allan cyn gynted ag y bydd y glaw yn peidio, pan ddaw adar allan i fwyta.
+Mae adar bach yn gorffwys. Chwiliwch yr awyr am adar ysglyfaethus neu eisteddwch ger dŵr.
+Adar cân y trofannau a’r de
+Rhywogaethau: %@
+Gwanwyn: mae adar mudol yn dychwelyd a’r gwrywod yn canu. Gall ynysoedd a phentiroedd lenwi ag adar dros nos.
+Dechrau taith
+Arhoswch ar y cloddiau a defnyddiwch y cuddfannau. Gyda’r haul y tu ôl i chi fe welwch y lliwiau ar y dŵr.
+Yn dal yn brysur iawn. Rhowch gynnig ar goedwigoedd, gwrychoedd a glannau.
+Stopio
+Safwch a gwrandewch yn gyntaf. Clywir y rhan fwyaf o adar y goedwig cyn eu gweld.
+Stori a hanes
+Haf: mae rhieni’n bwydo eu cywion. Cadwch draw o nythod a nythfeydd.
+Gwenoliaid duon a sïednod
+Dywedwch wrth rywun ble rydych yn mynd, gwiriwch y tywydd a pharchwch ardaloedd gwarchodedig.
+Amser gorau’r dydd. Mae adar yn canu ac yn bwyta cyn i’r aer gynhesu.
+Mae’r rhestrau gwledydd yn cyfrif cofnodion agored ers 2000. Gall aderyn sydd ar goll fyw yno o hyd, ac mae gan leoedd â llawer o wylwyr restrau hirach.
+Y cynefin yw’r un nodweddiadol ar gyfer pob teulu o adar. Gall ambell rywogaeth fod yn wahanol.
+Nid yw’r testun hwn yn eich iaith chi eto, felly mae’n ymddangos yn Saesneg.
+Rhywogaethau dan fygythiad
+Bronfreithod, gwybedogion a drudwy
+Titwod a thelorion
+Data annigonol
+Dinas a phentref
+Teithiwch gyda thywysydd, arhoswch ymhell o nythfeydd a pheidiwch byth â rhwystro llwybr aderyn i’r môr.
+Poeth iawn. Ewch gyda’r wawr, ewch â dŵr a chwiliwch ger ffynhonnau.
+Fideo
+Bregus
+Rhydwyr
+Arhoswch am aer cynnes ddiwedd y bore, pan fydd eryrod a fwlturiaid yn dechrau hofran. Mae’r tywydd yn newid yn gyflym.
+Cerddwch yn araf ar hyd y llwyni gyda’r golau cyntaf. Mae telorion yn canu o’r brigau uchaf.
+Gwyliwch o bentir neu o ddec fferi. Mae gwynt tua’r tir yn dod ag adar môr yn nes.
+Tywydd ar gyfer gwylio adar
+Gwlyptir
+Ble a phryd
+Gwyntog. Chwiliwch ar ochr gysgodol bryniau a gwrychoedd a gwyliwch y môr o le diogel.
+Gaeaf: mae hwyaid, gwyddau a rhydwyr yn casglu ar lynnoedd a deltâu. Mae’r dyddiau’n fyr, dechreuwch yn gynnar.
+Cnocellau a thwcaniaid
+Mae’ch dyddiadur yn aros ar eich dyfeisiau. Ni all neb arall ei ddarllen oni bai eich bod yn ei rannu.

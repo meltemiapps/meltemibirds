@@ -1,0 +1,156 @@
+Speicis an domhain: %@, as líne
+Éan ó do thír gach lá, lena scéal.
+Faoin éan seo
+Gach éan sa ghnáthóg seo
+Gnáthóg ar bith
+In aice leat an mhí seo
+Fómhar: téann éin chreiche, storcanna agus lapairí chuig a n-áiteanna geimhridh. Féach ar chaolais agus ar mhurlaigh.
+An solas is fearr
+An solas is fearr anois
+Na míonna is fearr
+Éan an lae
+Éin
+Itheann na héin arís agus eitlíonn siad chuig a bhfaraí. Féach ar lochanna agus ar ghiolcarnach.
+Éin le cuardach
+Éin le cuardach i do thír an mhí seo.
+Éin a bhfuil scéal acu
+Cósta
+Fuar. Tá a gcuid fuinnimh de dhíth ar na héin, ná scanraigh iad. Meallann uisce gan oighear go leor acu.
+Tar sa dá uair an chloig roimh lán mara, nuair a chruinníonn lapairí gar don chladach.
+Stádas caomhnaithe
+Tíortha
+Tír
+Comhaireann sé síos go dtí na huaireanta is gníomhaí do na héin.
+Corra, ralóga agus bustaird
+Creidiúintí
+I mbaol criticiúil
+Préacháin, scréachóga agus óróil
+Cuacha agus túracónna
+Cór an bhreacadh lae
+Scrios
+Fásach
+Ná seinn glaonna éan lasmuigh i séasúr na neadaíochta. Cuireann sé tuirse ar na héin.
+Lachain, géanna agus ealaí
+Iolair, seabhaic agus fabhcúin
+Cuir deireadh leis an turas
+I mbaol
+Solas an tráthnóna
+Easpórtáil mar thábla (CSV)
+Díobhaí
+Díobhaí san fhiáin
+Fine
+Fine agus stádas
+Rogha
+Roghanna
+Scagairí
+Glasáin, gealóga agus gealbhain
+Arna chur síos den chéad uair ag
+Foraois
+Ar tháinig tú ar éan gortaithe? Coinnigh sa dorchadas é, te agus ciúin, ná tabhair bia dó agus cuir glao ar ionad tarrthála fiadhúlra.
+Ón Vicipéid, CC BY-SA 4.0, giorraithe
+Téigh amach leis an gcéad solas agus féach ar aon uisce. Tabhair leat níos mó uisce ná mar a cheapann tú atá uait.
+Ag dul amach? Tosaigh turas agus comhair éin ar an scáileán glasála.
+Dea-nósanna
+Go maith anois
+Áiteanna maithe sa tír seo
+Aimsir mhaith do na héin. Is furasta éin bheaga cheoil a aimsiú le gaoth éadrom.
+Féarach agus páirceanna
+Foitheacha agus lómaí
+Grúpa
+Faoileáin agus geabhróga
+Gnáthóg
+Gnáthóga
+Éist lena ghuth
+Báisteach throm. Is é folachán nó fuinneog an áit is fearr inniu.
+Corra éisc, storcanna agus peileacáin
+Chonaic mé an t-éan seo
+I séasúr
+Ar liosta do shaoil
+Dialann
+Coinnigh siar. Má athraíonn éan a iompar, tá tú róghar dó.
+Cruidíní, beachadóirí agus húpúnna
+Fuiseoga agus fáinleoga
+Is lú imní
+Liosta saoil
+Éist le hulchabháin agus le tuirní lín. Ná dírigh soilse ar éin.
+Féach suas ar sheandíonta, i bpáirceanna agus i gcalafoirt. Is ciúine go luath maidin Domhnaigh.
+Léarscáil
+Maquis agus scrobarnach
+Meán lae
+Míonna ina dtaifeadtar é
+Maidin
+Sliabh
+Ainm le sínte fada nó gan iad, nó ainm eolaíoch
+Ainmneacha i dteangacha eile
+Gar do bheith i mbaol
+Na háiteanna maithe is gaire
+Ná roinn riamh áit bheacht neide ná éin neamhchoitianta atá ag pórú.
+An chéad solas maith eile
+Oíche
+Tuirní lín
+Gan chuntais, gan fhógraí, gan anailísíocht agus gan rianú. Fanann d’áit, do dhialann agus do roghanna ar do ghléasanna.
+Níor aimsíodh éan ar bith. Bain triail as níos lú scagairí.
+Níl éan ar bith ann fós. Oscail éan agus tapáil “Chonaic mé an t-éan seo”.
+Gan taifid oscailte: %@.
+Taifeadta go minic
+Oscail i Léarscáileanna
+Farraige oscailte
+Ord
+Ostraisí, cíbhithe agus a ngaolta
+Turas
+Ulchabháin
+Pearóidí
+Patraiscí agus piasúin
+Piongainí
+Grianghraf
+Laghdaíodh nó giorraíodh na grianghraif, na fuaimeanna agus na físeáin don aip seo.
+Colúir agus fearáin
+Áiteanna
+Oighear polach
+I láthair an mhí seo
+Is annamh a thaifeadtar
+Le taifid: %@
+Taifeadta go rialta
+Éin ghaolmhara
+Féach ar chuaillí agus ar shreanga agus fan ar an gcosán. Neadaíonn go leor éan anseo ar an talamh.
+Éin mhara
+Féach ar gach ceann
+Feicthe arís
+Ceathanna. Téigh amach chomh luath is a stopann an bháisteach, nuair a thagann na héin amach ag ithe.
+Ligeann éin bheaga a scíth. Cuardaigh éin chreiche ar foluain sa spéir nó suigh cois uisce.
+Éin cheoil na dtrópaicí agus an deiscirt
+Speicis: %@
+Earrach: filleann éin imirce agus canann na fireannaigh. Is féidir le hoileáin agus le rinnte líonadh le héin thar oíche.
+Tosaigh turas
+Fan ar na claíocha agus úsáid na folacháin. Leis an ngrian ar do chúl feicfidh tú na dathanna ar an uisce.
+An-ghníomhach fós. Bain triail as coillte, fálta sceach agus bruacha.
+Stop
+Stop agus éist ar dtús. Cloistear formhór na n-éan foraoise sula bhfeictear iad.
+Scéal agus stair
+Samhradh: cothaíonn na tuismitheoirí a n-éiníní. Fan amach ó neadacha agus ó choilíneachtaí.
+Gabhláin ghaoithe agus dordéin
+Inis do dhuine cá bhfuil tú ag dul, seiceáil an aimsir agus tabhair urraim do limistéir chosanta.
+An t-am is fearr den lá. Canann agus itheann na héin sula dtéann an t-aer i dteas.
+Comhaireann na liostaí tíre taifid oscailte ó 2000. D’fhéadfadh éan atá ar iarraidh a bheith ina chónaí ann fós, agus bíonn liostaí níos faide ag áiteanna a bhfuil go leor breathnóirí iontu.
+Is í an ghnáthóg an ceann is gnách do gach fine éan. D’fhéadfadh speicis ar leith a bheith éagsúil.
+Níl an téacs seo i do theanga fós, mar sin tá sé i mBéarla.
+Speicis faoi bhagairt
+Smólaigh, cuilire agus druideanna
+Meantáin agus ceolairí
+Easpa sonraí
+Cathair agus sráidbhaile
+Taistil le treoraí, fan i bhfad ó choilíneachtaí agus ná cuir bac riamh ar bhealach éin chun na farraige.
+An-te. Téigh amach le breacadh an lae, tabhair uisce leat agus cuardaigh in aice le foinsí.
+Físeán
+Leochaileach
+Lapairí
+Fan leis an aer te déanach ar maidin, nuair a thosaíonn iolair agus bultúir ag faoileáil. Athraíonn an aimsir go tapa.
+Siúil go mall feadh na dtor leis an gcéad solas. Canann ceolairí ó na craobhóga is airde.
+Féach ó rinn nó ó dheic farantóireachta. Tugann gaoth chun an chladaigh na héin mhara níos gaire.
+Aimsir le haghaidh faire éan
+Bogach
+Cá háit agus cathain
+Gaofar. Cuardaigh ar thaobh na fothana de chnoic agus d’fhálta agus féach ar an bhfarraige ó áit shábháilte.
+Geimhreadh: cruinníonn lachain, géanna agus lapairí ar lochanna agus ar dheiltí. Tá na laethanta gearr, tosaigh go luath.
+Cnagairí agus túcáin
+Fanann do dhialann ar do ghléasanna. Ní féidir le duine ar bith eile í a léamh mura roinneann tú í.

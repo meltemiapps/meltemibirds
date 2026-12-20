@@ -1,0 +1,227 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSLocationWhenInUseUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Meltemi Birds διαβάζει μία φορά τη θέση σας για να διαλέξει τον κοντινότερο τόπο. Στρογγυλεύεται περίπου στο χιλιόμετρο και μένει στις συσκευές σας, εκτός αν ενεργοποιήσετε την πρόγνωση."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds reads your position once to choose the nearest place. It is rounded to about a kilometre and stays on your devices unless you turn on the forecast."
+          }
+        },
+        "be": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds адзін раз счытвае ваша месцазнаходжанне, каб выбраць бліжэйшае месца. Яно акругляецца прыкладна да кіламетра і застаецца на вашых прыладах, калі вы не ўключыце прагноз."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds прочита местоположението ви веднъж, за да избере най-близкото място. То се закръгля до около километър и остава на вашите устройства, освен ако не включите прогнозата."
+          }
+        },
+        "bs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds jednom čita vaš položaj radi odabira najbližeg mjesta. Zaokružuje se na otprilike kilometar i ostaje na vašim uređajima, osim ako uključite prognozu."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds llegeix la vostra posició una vegada per triar el lloc més proper. S’arrodoneix a un quilòmetre aproximadament i es queda en els vostres dispositius, tret que activeu la previsió."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds přečte vaši polohu jednou a vybere podle ní nejbližší místo. Zaokrouhlí ji asi na kilometr a nechá ve vašich zařízeních, pokud nezapnete předpověď."
+          }
+        },
+        "cy": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mae Meltemi Birds yn darllen eich lleoliad unwaith i ddewis y lle agosaf. Caiff ei dalgrynnu i tua chilometr ac mae’n aros ar eich dyfeisiau oni bai eich bod yn troi’r rhagolwg ymlaen."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds læser din position én gang for at vælge det nærmeste sted. Den afrundes til cirka en kilometer og bliver på dine enheder, medmindre du slår vejrudsigten til."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds liest Ihren Standort einmal, um den nächstgelegenen Ort zu wählen. Er wird auf etwa einen Kilometer gerundet und bleibt auf Ihren Geräten, außer Sie schalten die Vorhersage ein."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds lee tu posición una vez para elegir el lugar más cercano. Se redondea a un kilómetro aproximadamente y se queda en tus dispositivos, salvo que actives el pronóstico."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds loeb teie asukohta üks kord, et valida lähim koht. See ümardatakse umbes kilomeetrini ja jääb teie seadmetesse, kui te ennustust sisse ei lülita."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds lukee sijaintisi kerran valitakseen lähimmän paikan. Se pyöristetään noin kilometriin ja pysyy laitteillasi, ellet ota ennustetta käyttöön."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds lit votre position une seule fois pour choisir le lieu le plus proche. Elle est arrondie à un kilomètre environ et reste sur vos appareils, sauf si vous activez les prévisions."
+          }
+        },
+        "ga": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Léann Meltemi Birds do shuíomh uair amháin chun an áit is gaire a roghnú. Slánaítear go thart ar chiliméadar é agus fanann sé ar do ghléasanna mura gcasann tú air an réamhaisnéis."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds jednom čita vaš položaj radi odabira najbližeg mjesta. Zaokružuje se na otprilike kilometar i ostaje na vašim uređajima, osim ako uključite prognozu."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Meltemi Birds egyszer olvassa be a helyzetét, hogy kiválassza a legközelebbi helyet. Nagyjából egy kilométerre kerekíti, és az eszközein marad, hacsak be nem kapcsolja az előrejelzést."
+          }
+        },
+        "is": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds les staðsetningu þína einu sinni til að velja næsta stað. Hún er námunduð að um einum kílómetra og helst á tækjunum þínum nema þú kveikir á spánni."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds legge la tua posizione una volta per scegliere il luogo più vicino. Viene arrotondata a circa un chilometro e resta sui tuoi dispositivi, a meno che tu non attivi le previsioni."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds vieną kartą nuskaito jūsų vietą, kad parinktų artimiausią. Ji suapvalinama maždaug iki kilometro ir lieka jūsų įrenginiuose, nebent įjungsite prognozę."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds vienreiz nolasa jūsu atrašanās vietu, lai izvēlētos tuvāko vietu. To noapaļo aptuveni līdz kilometram, un tā paliek jūsu ierīcēs, ja vien neieslēdzat prognozi."
+          }
+        },
+        "mk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds еднаш ја чита вашата положба за да го избере најблиското место. Се заокружува на околу километар и останува на вашите уреди, освен ако не ја вклучите прогнозата."
+          }
+        },
+        "mt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds taqra l-post tiegħek darba biex tagħżel l-eqreb post. Jitqarreb għal madwar kilometru u jibqa' fuq l-apparati tiegħek sakemm ma tixgħelx it-tbassir."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds leser posisjonen din én gang for å velge det nærmeste stedet. Den avrundes til omtrent en kilometer og blir på enhetene dine, med mindre du slår på værvarselet."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds leest je positie één keer om de dichtstbijzijnde plaats te kiezen. Die wordt afgerond op ongeveer een kilometer en blijft op je apparaten, tenzij je de verwachting aanzet."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds odczytuje twoje położenie raz, aby wybrać najbliższe miejsce. Jest ono zaokrąglane do około kilometra i zostaje na Twoich urządzeniach, chyba że włączysz prognozę."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A app Meltemi Birds lê a sua posição uma vez para escolher o lugar mais próximo. É arredondada a cerca de um quilómetro e fica nos seus dispositivos, a menos que ative a previsão."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds vă citește poziția o singură dată pentru a alege cel mai apropiat loc. Este rotunjită la aproximativ un kilometru și rămâne pe dispozitivele dumneavoastră, dacă nu porniți prognoza."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds один раз читает ваше местоположение, чтобы выбрать ближайшее место. Оно округляется примерно до километра и остаётся на ваших устройствах, если вы не включите прогноз."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds prečíta vašu polohu raz a vyberie podľa nej najbližšie miesto. Zaokrúhli ju asi na kilometer a nechá v vašich zariadeniach, ak nezapnete predpoveď."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds enkrat prebere vaš položaj, da izbere najbližji kraj. Zaokroži se na približno kilometer in ostane v vaših napravah, razen če vklopite napoved."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds e lexon vendndodhjen tuaj një herë për të zgjedhur vendin më të afërt. Rrumbullakoset në rreth një kilometër dhe qëndron në pajisjet tuaja, përveçse kur ndizni parashikimin."
+          }
+        },
+        "sr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds једном чита ваш положај ради избора најближег места. Заокружује се на око километар и остаје на вашим уређајима, осим ако укључите прогнозу."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds läser din position en gång för att välja närmaste plats. Den avrundas till ungefär en kilometer och stannar på dina enheter om du inte slår på prognosen."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds en yakın yeri seçmek için konumunuzu bir kez okur. Konum yaklaşık bir kilometreye yuvarlanır ve tahmini açmadığınız sürece aygıtlarınızda kalır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meltemi Birds один раз зчитує ваше розташування, щоб вибрати найближче місце. Воно заокруглюється приблизно до кілометра й залишається на ваших пристроях, якщо ви не ввімкнете прогноз."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

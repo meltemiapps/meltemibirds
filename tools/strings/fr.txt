@@ -1,0 +1,156 @@
+%@ espèces du monde, hors ligne
+Un oiseau de votre pays pour chaque jour, avec son histoire.
+À propos de cet oiseau
+Tous les oiseaux de cet habitat
+Tout habitat
+Près de vous ce mois-ci
+Automne : rapaces, cigognes et limicoles gagnent leurs quartiers d’hiver. Surveillez les détroits et les lagunes.
+Meilleure lumière
+Meilleure lumière maintenant
+Meilleurs mois
+Oiseau du jour
+Oiseaux
+Les oiseaux se nourrissent à nouveau et rejoignent leurs dortoirs. Observez les lacs et les roselières.
+Oiseaux à rechercher
+Oiseaux à rechercher dans votre pays ce mois-ci.
+Oiseaux avec une histoire
+Côte
+Froid. Les oiseaux ont besoin de leur énergie, ne les faites pas s’envoler. L’eau non gelée en attire beaucoup.
+Venez dans les deux heures avant la marée haute, quand les limicoles se rassemblent près du rivage.
+Statut de conservation
+Pays
+Pays
+Compte à rebours jusqu’aux heures où les oiseaux sont les plus actifs.
+Grues, râles et outardes
+Crédits
+En danger critique
+Corvidés, pies-grièches et loriots
+Coucous et touracos
+Concert de l’aube
+Supprimer
+Désert
+Ne diffusez pas de chants d’oiseaux dehors en période de nidification. Cela les épuise.
+Canards, oies et cygnes
+Aigles, éperviers et faucons
+Terminer la sortie
+En danger
+Lumière du soir
+Exporter en tableau (CSV)
+Éteint
+Éteint à l’état sauvage
+Famille
+Famille et statut
+Favori
+Favoris
+Filtres
+Pinsons, bruants et moineaux
+Décrit d’abord par
+Forêt
+Vous avez trouvé un oiseau blessé ? Gardez-le au noir, au chaud et au calme, ne le nourrissez pas et appelez un centre de soins pour la faune sauvage.
+Extrait de Wikipédia, CC BY-SA 4.0, abrégé
+Partez aux premières lueurs et surveillez chaque point d’eau. Emportez plus d’eau que vous ne pensez nécessaire.
+Vous sortez ? Commencez une sortie pour compter les oiseaux sur l’écran verrouillé.
+Bonnes habitudes
+Bien en ce moment
+Bons endroits dans ce pays
+Beau temps pour les oiseaux. Par vent léger, les petits passereaux sont faciles à trouver.
+Prairies et champs
+Grèbes et plongeons
+Groupe
+Goélands et sternes
+Habitat
+Habitats
+Écouter sa voix
+Forte pluie. Un observatoire ou une fenêtre est le meilleur endroit aujourd’hui.
+Hérons, cigognes et pélicans
+J’ai vu cet oiseau
+De saison
+Dans votre liste de vie
+Carnet
+Gardez vos distances. Si un oiseau change de comportement, vous êtes trop près.
+Martins-pêcheurs, guêpiers et huppes
+Alouettes et hirondelles
+Préoccupation mineure
+Liste de vie
+Écoutez les chouettes et les engoulevents. N’éclairez pas les oiseaux.
+Levez les yeux vers les vieux toits, dans les parcs et les ports. Le dimanche tôt est le moment le plus calme.
+Carte
+Maquis et broussailles
+Midi
+Mois où il est signalé
+Matin
+Montagne
+Nom avec ou sans accents, ou nom scientifique
+Noms dans d’autres langues
+Quasi menacé
+Bons endroits les plus proches
+Ne révélez jamais l’emplacement exact d’un nid ou d’un nicheur rare.
+Prochaine bonne lumière
+Nuit
+Engoulevents
+Ni comptes, ni publicité, ni statistiques, ni suivi. Votre lieu, votre carnet et vos favoris restent sur vos appareils.
+Aucun oiseau trouvé. Essayez avec moins de filtres.
+Pas encore d’oiseaux. Ouvrez un oiseau et touchez « J’ai vu cet oiseau ».
+Aucune donnée ouverte : %@.
+Souvent signalé
+Ouvrir dans Plans
+Haute mer
+Ordre
+Autruches, kiwis et leurs cousins
+Sortie
+Chouettes et hiboux
+Perroquets
+Perdrix et faisans
+Manchots
+Photo
+Les photos, les sons et les vidéos ont été réduits ou raccourcis pour cette app.
+Pigeons et tourterelles
+Lieux
+Glace polaire
+Présent ce mois-ci
+Rarement signalé
+Signalé : %@
+Régulièrement signalé
+Oiseaux apparentés
+Examinez les piquets et les fils, et restez sur le chemin. Beaucoup d’oiseaux nichent ici au sol.
+Oiseaux de mer
+Tout voir
+Vu à nouveau
+Averses. Sortez dès que la pluie cesse, quand les oiseaux viennent se nourrir.
+Les petits oiseaux se reposent. Cherchez les rapaces en vol, ou asseyez-vous près de l’eau.
+Passereaux des tropiques et du sud
+Espèces : %@
+Printemps : les migrateurs reviennent et les mâles chantent. Îles et caps peuvent se remplir d’oiseaux en une nuit.
+Commencer une sortie
+Restez sur les digues et utilisez les observatoires. Gardez le soleil dans le dos pour voir les couleurs sur l’eau.
+Encore très actifs. Essayez les bois, les haies et les bords de l’eau.
+Arrêter
+Arrêtez-vous et écoutez d’abord. On entend la plupart des oiseaux de forêt avant de les voir.
+Histoire et légende
+Été : les parents nourrissent leurs petits. Restez loin des nids et des colonies.
+Martinets et colibris
+Dites à quelqu’un où vous allez, consultez la météo et respectez les espaces protégés.
+Le meilleur moment de la journée. Les oiseaux chantent et mangent avant que l’air se réchauffe.
+Les listes par pays comptent les données ouvertes depuis 2000. Un oiseau absent peut quand même y vivre, et les lieux avec beaucoup d’observateurs ont des listes plus longues.
+L’habitat indiqué est celui, typique, de la famille. Certaines espèces peuvent différer.
+Ce texte n’existe pas encore dans votre langue, il est donc affiché en anglais.
+Espèces menacées
+Grives, gobemouches et étourneaux
+Mésanges et fauvettes
+Données insuffisantes
+Ville et village
+Voyagez avec un guide, restez loin des colonies et ne barrez jamais à un oiseau le chemin de la mer.
+Très chaud. Partez à l’aube, emportez de l’eau et cherchez près des sources.
+Vidéo
+Vulnérable
+Limicoles
+Attendez l’air chaud de la fin de matinée, quand aigles et vautours commencent à planer. Le temps change vite.
+Marchez lentement le long des buissons aux premières lueurs. Les fauvettes chantent au sommet des rameaux.
+Observez depuis un cap ou le pont d’un ferry. Le vent vers la côte rapproche les oiseaux de mer.
+Météo pour l’observation
+Zone humide
+Où et quand
+Venteux. Cherchez du côté abrité des collines et des haies, et observez la mer d’un endroit sûr.
+Hiver : canards, oies et limicoles se rassemblent sur les lacs et dans les deltas. Les jours sont courts, partez tôt.
+Pics et toucans
+Votre carnet reste sur vos appareils. Personne d’autre ne peut le lire si vous ne le partagez pas.

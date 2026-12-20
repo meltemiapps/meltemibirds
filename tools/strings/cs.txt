@@ -1,0 +1,156 @@
+Druhy světa: %@, offline
+Na každý den pták z vaší země a jeho příběh.
+O tomto ptákovi
+Všichni ptáci tohoto prostředí
+Jakékoli prostředí
+Ve vašem okolí tento měsíc
+Podzim: dravci, čápi a bahňáci táhnou na zimoviště. Sledujte průlivy a laguny.
+Nejlepší světlo
+Nejlepší světlo teď
+Nejlepší měsíce
+Pták dne
+Ptáci
+Ptáci se znovu krmí a letí na nocoviště. Sledujte jezera a rákosiny.
+Ptáci k hledání
+Ptáci, které můžete tento měsíc hledat ve své zemi.
+Ptáci s příběhem
+Pobřeží
+Zima. Ptáci potřebují energii, neplašte je. Nezamrzlá voda jich láká mnoho.
+Přijďte během dvou hodin před přílivem, kdy se bahňáci shromažďují blízko břehu.
+Stupeň ohrožení
+Země
+Země
+Odpočítává čas do hodin, kdy jsou ptáci nejaktivnější.
+Jeřábi, chřástalové a dropi
+Autoři
+Kriticky ohrožený
+Krkavcovití, ťuhýci a žluvy
+Kukačky a turakové
+Ranní sbor
+Smazat
+Poušť
+V době hnízdění nepřehrávejte venku ptačí hlasy. Ptáky to vyčerpává.
+Kachny, husy a labutě
+Orli, jestřábi a sokoli
+Ukončit vycházku
+Ohrožený
+Večerní světlo
+Exportovat jako tabulku (CSV)
+Vyhynulý
+Vyhynulý v přírodě
+Čeleď
+Čeleď a stav
+Oblíbený
+Oblíbené
+Filtry
+Pěnkavy, strnadi a vrabci
+Poprvé popsal
+Les
+Našli jste zraněného ptáka? Držte ho ve tmě, teple a klidu, nekrmte ho a zavolejte do záchranné stanice.
+Z Wikipedie, CC BY-SA 4.0, zkráceno
+Vyražte za prvního světla a sledujte každou vodu. Vezměte si víc vody, než myslíte, že potřebujete.
+Jdete ven? Začněte vycházku a počítejte ptáky na zamčené obrazovce.
+Dobré zvyky
+Teď vhodné
+Dobrá místa v této zemi
+Dobré počasí pro ptáky. Za slabého větru se drobní pěvci hledají snadno.
+Louky a pole
+Potápky a potáplice
+Skupina
+Racci a rybáci
+Prostředí
+Prostředí
+Poslechněte si hlas
+Silný déšť. Nejlepším místem je dnes pozorovatelna nebo okno.
+Volavky, čápi a pelikáni
+Viděl(a) jsem tohoto ptáka
+V sezóně
+Na vašem životním seznamu
+Deník
+Držte si odstup. Když pták změní chování, jste příliš blízko.
+Ledňáčci, vlhy a dudci
+Skřivani a vlaštovky
+Málo dotčený
+Životní seznam
+Poslouchejte sovy a lelky. Nesviťte na ptáky.
+Dívejte se vzhůru na staré střechy, v parcích a přístavech. Nejklidněji je v neděli brzy ráno.
+Mapa
+Macchie a křoviny
+Poledne
+Měsíce, kdy je zaznamenáván
+Dopoledne
+Hory
+Název s diakritikou i bez ní nebo vědecký název
+Názvy v jiných jazycích
+Téměř ohrožený
+Nejbližší dobrá místa
+Nikdy nesdílejte přesné místo hnízda nebo vzácného hnízdícího ptáka.
+Příští dobré světlo
+Noc
+Lelkové
+Žádné účty, reklamy, analytika ani sledování. Vaše místo, deník a oblíbené zůstávají na vašich zařízeních.
+Nebyli nalezeni žádní ptáci. Zkuste méně filtrů.
+Zatím žádní ptáci. Otevřete ptáka a klepněte na „Viděl(a) jsem tohoto ptáka“.
+Bez otevřených záznamů: %@.
+Zaznamenáván často
+Otevřít v Mapách
+Otevřené moře
+Řád
+Pštrosi, kiviové a příbuzní
+Vycházka
+Sovy
+Papoušci
+Koroptve a bažanti
+Tučňáci
+Fotka
+Fotky, zvuky a videa byly pro tuto aplikaci zmenšeny nebo zkráceny.
+Holubi a hrdličky
+Místa
+Polární led
+Přítomný tento měsíc
+Zaznamenáván vzácně
+Se záznamy: %@
+Zaznamenáván pravidelně
+Příbuzní ptáci
+Prohlížejte sloupky a dráty a zůstaňte na cestě. Mnoho ptáků tu hnízdí na zemi.
+Mořští ptáci
+Zobrazit vše
+Viděn znovu
+Přeháňky. Vyjděte, jakmile přestane pršet, protože ptáci se pak vydají za potravou.
+Drobní ptáci odpočívají. Hledejte plachtící dravce nebo si sedněte k vodě.
+Pěvci tropů a jihu
+Druhy: %@
+Jaro: tažní ptáci se vracejí a samci zpívají. Ostrovy a mysy se mohou přes noc zaplnit ptáky.
+Začít vycházku
+Zůstaňte na hrázích a využijte pozorovatelny. Se sluncem v zádech uvidíte barvy na vodě.
+Stále velmi aktivní. Zkuste lesy, živé ploty a břehy.
+Zastavit
+Nejdřív se zastavte a poslouchejte. Většinu lesních ptáků uslyšíte dřív, než je uvidíte.
+Příběh a historie
+Léto: rodiče krmí mláďata. Nechoďte k hnízdům a koloniím.
+Rorýsi a kolibříci
+Řekněte někomu, kam jdete, zkontrolujte počasí a respektujte chráněná území.
+Nejlepší část dne. Ptáci zpívají a krmí se, než se vzduch ohřeje.
+Seznamy zemí počítají otevřené záznamy od roku 2000. Chybějící pták tam přesto může žít a místa s mnoha pozorovateli mají delší seznamy.
+Prostředí je typické pro danou čeleď ptáků. Jednotlivé druhy se mohou lišit.
+Tento text zatím není ve vašem jazyce, proto se zobrazuje anglicky.
+Ohrožené druhy
+Drozdi, lejsci a špačci
+Sýkory a pěnice
+Nedostatek údajů
+Město a vesnice
+Cestujte s průvodcem, držte se daleko od kolonií a nikdy ptákovi neblokujte cestu k moři.
+Velké horko. Vyražte za svítání, vezměte si vodu a hledejte u pramenů.
+Video
+Zranitelný
+Bahňáci
+Počkejte na teplý vzduch pozdě dopoledne, kdy orli a supi začínají plachtit. Počasí se rychle mění.
+Jděte pomalu podél keřů za prvního světla. Pěnice zpívají z nejvyšších větviček.
+Sledujte moře z mysu nebo z paluby trajektu. Vítr k pevnině přivádí mořské ptáky blíž.
+Počasí pro pozorování ptáků
+Mokřad
+Kde a kdy
+Větrno. Hledejte na závětrné straně kopců a živých plotů a moře sledujte z bezpečného místa.
+Zima: kachny, husy a bahňáci se shromažďují na jezerech a v deltách. Dny jsou krátké, začněte brzy.
+Datlové a tukani
+Váš deník zůstává na vašich zařízeních. Nikdo jiný ho nepřečte, pokud ho nebudete sdílet.

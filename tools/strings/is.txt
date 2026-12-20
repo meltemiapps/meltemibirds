@@ -1,0 +1,156 @@
+Tegundir heimsins: %@, án nettengingar
+Fugl frá landinu þínu fyrir hvern dag, með sögu sinni.
+Um þennan fugl
+Allir fuglar þessa búsvæðis
+Hvaða búsvæði sem er
+Nálægt þér þennan mánuð
+Haust: ránfuglar, storkar og vaðfuglar fara á vetrarstöðvar. Fylgstu með sundum og lónum.
+Besta birtan
+Besta birtan núna
+Bestu mánuðirnir
+Fugl dagsins
+Fuglar
+Fuglarnir éta aftur og fljúga á náttstaði. Fylgstu með vötnum og sefi.
+Fuglar til að leita að
+Fuglar til að leita að í landinu þínu þennan mánuð.
+Fuglar með sögur
+Strönd
+Kalt. Fuglarnir þurfa á orkunni að halda, ekki fæla þá upp. Ófrosið vatn laðar marga að.
+Komdu síðustu tvo tímana fyrir háflóð, þegar vaðfuglar safnast saman nálægt fjörunni.
+Verndarstaða
+Lönd
+Land
+Telur niður að þeim stundum þegar fuglar eru virkastir.
+Trönur, rellur og trappar
+Höfundar
+Í bráðri hættu
+Hrafnar, svarrar og laufglóar
+Gaukar og túrakóar
+Morgunkór
+Eyða
+Eyðimörk
+Ekki spila fuglahljóð úti á varptíma. Það þreytir fuglana.
+Endur, gæsir og álftir
+Ernir, haukar og fálkar
+Ljúka ferð
+Í hættu
+Kvöldbirta
+Flytja út sem töflu (CSV)
+Útdauð
+Útdauð í náttúrunni
+Ætt
+Ætt og staða
+Uppáhald
+Uppáhaldsfuglar
+Síur
+Finkur, tittlingar og spörvar
+Fyrst lýst af
+Skógur
+Fannstu særðan fugl? Hafðu hann í myrkri, hlýju og ró, ekki gefa honum að éta og hringdu í dýraathvarf.
+Af Wikipediu, CC BY-SA 4.0, stytt
+Farðu við fyrstu birtu og fylgstu með öllu vatni. Taktu meira vatn með en þú heldur að þurfi.
+Ertu að fara út? Byrjaðu ferð og teldu fugla á lásskjánum.
+Góðar venjur
+Gott núna
+Góðir staðir í þessu landi
+Gott veður fyrir fugla. Í hægum vindi er auðvelt að finna litla söngfugla.
+Graslendi og akrar
+Goðar og brúsar
+Hópur
+Máfar og þernur
+Búsvæði
+Búsvæði
+Hlustaðu á röddina
+Mikil rigning. Fuglaskýli eða gluggi er besti staðurinn í dag.
+Hegrar, storkar og pelíkanar
+Ég sá þennan fugl
+Á réttum tíma
+Á lífslistanum þínum
+Dagbók
+Haltu fjarlægð. Ef fugl breytir hegðun ertu of nálægt.
+Bláþyrlar, býsvelgir og herfuglar
+Lævirkjar og svölur
+Ekki í hættu
+Lífslisti
+Hlustaðu eftir uglum og náttförum. Ekki lýsa á fugla.
+Horfðu upp á gömul þök, í görðum og höfnum. Snemma á sunnudagsmorgni er rólegast.
+Kort
+Makkíkjarr og runnar
+Hádegi
+Mánuðir þegar hann er skráður
+Fyrir hádegi
+Fjöll
+Nafn með eða án brodda, eða fræðiheiti
+Nöfn á öðrum málum
+Í nokkurri hættu
+Næstu góðu staðir
+Segðu aldrei frá nákvæmum stað hreiðurs eða sjaldgæfs varpfugls.
+Næsta góða birta
+Nótt
+Náttfarar
+Engir reikningar, engar auglýsingar, engin greining og engin rakning. Staðurinn þinn, dagbókin og uppáhaldsfuglarnir verða áfram í tækjunum þínum.
+Engir fuglar fundust. Prófaðu færri síur.
+Engir fuglar enn. Opnaðu fugl og ýttu á „Ég sá þennan fugl“.
+Engar opnar skráningar: %@.
+Oft skráður
+Opna í Kortum
+Úthaf
+Ættbálkur
+Strútar, kívífuglar og ættingjar
+Ferð
+Uglur
+Páfagaukar
+Akurhænur og fasanar
+Mörgæsir
+Mynd
+Myndir, hljóð og myndskeið hafa verið minnkuð eða stytt fyrir þetta forrit.
+Dúfur
+Staðir
+Heimskautaís
+Er hér þennan mánuð
+Sjaldan skráður
+Skráð: %@
+Reglulega skráður
+Skyldir fuglar
+Skoðaðu staura og víra og haltu þig á stígnum. Margir fuglar verpa hér á jörðinni.
+Sjófuglar
+Sýna alla
+Sást aftur
+Skúrir. Farðu út um leið og styttir upp, þá koma fuglarnir fram að éta.
+Smáfuglar hvílast. Leitaðu að svífandi ránfuglum á himni eða sestu við vatn.
+Söngfuglar hitabeltis og suðurs
+Tegundir: %@
+Vor: farfuglar snúa aftur og karlfuglar syngja. Eyjar og höfðar geta fyllst af fuglum á einni nóttu.
+Byrja ferð
+Vertu á görðunum og notaðu skýlin. Með sólina í bakið sérðu litina á vatninu.
+Enn mjög virkir. Prófaðu skóga, limgerði og bakka.
+Stöðva
+Stoppaðu fyrst og hlustaðu. Flestir skógarfuglar heyrast áður en þeir sjást.
+Sagan
+Sumar: foreldrar fæða unga sína. Haltu þig frá hreiðrum og vörpum.
+Múrsvölungar og kólibrífuglar
+Segðu einhverjum hvert þú ferð, athugaðu veðrið og virtu friðlýst svæði.
+Besti tími dagsins. Fuglar syngja og éta áður en loftið hlýnar.
+Landalistarnir telja opnar skráningar frá árinu 2000. Fugl sem vantar getur samt lifað þar og staðir með marga athugendur eiga lengri lista.
+Búsvæðið er það dæmigerða fyrir hverja fuglaætt. Einstakar tegundir geta verið frábrugðnar.
+Þessi texti er ekki enn til á þínu máli og birtist því á ensku.
+Tegundir í hættu
+Þrestir, gríplar og starar
+Meisur og söngvarar
+Of lítil gögn
+Borg og þorp
+Ferðastu með leiðsögn, haltu þig langt frá vörpum og lokaðu aldrei leið fugls til sjávar.
+Mjög heitt. Farðu í dögun, taktu vatn og leitaðu nálægt lindum.
+Myndskeið
+Í yfirvofandi hættu
+Vaðfuglar
+Bíddu eftir heitu lofti seint að morgni, þegar ernir og gammar byrja að svífa. Veðrið breytist hratt.
+Gakktu hægt meðfram runnum við fyrstu birtu. Söngvarar syngja af efstu greinum.
+Fylgstu með af höfða eða ferjuþilfari. Vindur að landi færir sjófugla nær.
+Veður til fuglaskoðunar
+Votlendi
+Hvar og hvenær
+Hvasst. Leitaðu í skjóli við hæðir og limgerði og horfðu á sjóinn frá öruggum stað.
+Vetur: endur, gæsir og vaðfuglar safnast saman á vötnum og í ósum. Dagarnir eru stuttir, byrjaðu snemma.
+Spætur og túkanar
+Dagbókin verður áfram í tækjunum þínum. Enginn annar getur lesið hana nema þú deilir henni.

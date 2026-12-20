@@ -1,0 +1,156 @@
+Vrste svijeta: %@, bez interneta
+Za svaki dan ptica iz vaše zemlje i njezina priča.
+O ovoj ptici
+Sve ptice ovog staništa
+Bilo koje stanište
+U vašoj blizini ovog mjeseca
+Jesen: grabljivice, rode i ćurlini lete na zimovališta. Promatrajte tjesnace i lagune.
+Najbolje svjetlo
+Najbolje svjetlo sada
+Najbolji mjeseci
+Ptica dana
+Ptice
+Ptice se opet hrane i lete na noćilišta. Promatrajte jezera i tršćake.
+Ptice za potragu
+Ptice koje ovog mjeseca možete potražiti u svojoj zemlji.
+Ptice s pričom
+Obala
+Hladno. Pticama treba energija, zato ih ne plašite. Nezaleđena voda privlači mnoge.
+Dođite u dva sata prije plime, kada se ćurlini okupljaju blizu obale.
+Status ugroženosti
+Zemlje
+Zemlja
+Odbrojava do sati u kojima su ptice najaktivnije.
+Ždralovi, kokošice i droplje
+Autori
+Kritično ugrožena
+Vrane, svračci i vuge
+Kukavice i turaci
+Jutarnji zbor
+Izbriši
+Pustinja
+Ne puštajte glasove ptica na otvorenom u doba gniježđenja. To iscrpljuje ptice.
+Patke, guske i labudovi
+Orlovi, jastrebovi i sokolovi
+Završi izlet
+Ugrožena
+Večernje svjetlo
+Izvezi kao tablicu (CSV)
+Izumrla
+Izumrla u prirodi
+Porodica
+Porodica i status
+Omiljena
+Omiljene
+Filtri
+Zebe, strnadice i vrapci
+Prvi opisao
+Šuma
+Pronašli ste ozlijeđenu pticu? Držite je u mraku, na toplom i u miru, ne hranite je i nazovite oporavilište za divlje životinje.
+Iz Wikipedije, CC BY-SA 4.0, skraćeno
+Krenite s prvim svjetlom i promatrajte svaku vodu. Ponesite više vode nego što mislite da trebate.
+Izlazite? Započnite izlet i brojite ptice na zaključanom zaslonu.
+Dobre navike
+Dobro sada
+Dobra mjesta u ovoj zemlji
+Dobro vrijeme za ptice. Uz slab vjetar male pjevice lako je pronaći.
+Travnjaci i polja
+Gnjurci i plijenori
+Skupina
+Galebovi i čigre
+Stanište
+Staništa
+Poslušajte njezin glas
+Jaka kiša. Danas je najbolje mjesto promatračnica ili prozor.
+Čaplje, rode i pelikani
+Vidio/la sam ovu pticu
+U sezoni
+Na vašem životnom popisu
+Dnevnik
+Držite razmak. Ako ptica promijeni ponašanje, preblizu ste.
+Vodomari, pčelarice i pupavci
+Ševe i lastavice
+Najmanje zabrinjavajuća
+Životni popis
+Slušajte sove i legnje. Ne svijetlite u ptice.
+Gledajte uvis prema starim krovovima, u parkovima i lukama. Najmirnije je rano nedjeljom.
+Karta
+Makija i grmlje
+Podne
+Mjeseci u kojima je zabilježena
+Prijepodne
+Planine
+Ime s dijakritičkim znakovima ili bez njih ili znanstveno ime
+Imena na drugim jezicima
+Gotovo ugrožena
+Najbliža dobra mjesta
+Nikad ne dijelite točno mjesto gnijezda ili rijetke gnjezdarice.
+Sljedeće dobro svjetlo
+Noć
+Legnji
+Bez računa, oglasa, analitike i praćenja. Vaše mjesto, dnevnik i omiljene ostaju na vašim uređajima.
+Nema pronađenih ptica. Pokušajte s manje filtara.
+Još nema ptica. Otvorite pticu i dodirnite „Vidio/la sam ovu pticu”.
+Bez otvorenih zapisa: %@.
+Često bilježena
+Otvori u Kartama
+Otvoreno more
+Red
+Nojevi, kiviji i srodnici
+Izlet
+Sove
+Papige
+Trčke i fazani
+Pingvini
+Fotografija
+Fotografije, zvukovi i videozapisi smanjeni su ili skraćeni za ovu aplikaciju.
+Golubovi i grlice
+Mjesta
+Polarni led
+Prisutna ovog mjeseca
+Rijetko bilježena
+Sa zapisima: %@
+Redovito bilježena
+Srodne ptice
+Pregledajte stupove i žice i ostanite na stazi. Mnoge se ptice ovdje gnijezde na tlu.
+Morske ptice
+Prikaži sve
+Ponovno viđena
+Pljuskovi. Izađite čim kiša stane, kada ptice izlaze hraniti se.
+Male ptice odmaraju. Potražite grabljivice koje jedre ili sjednite uz vodu.
+Pjevice tropa i juga
+Vrste: %@
+Proljeće: selice se vraćaju i mužjaci pjevaju. Otoci i rtovi mogu se preko noći ispuniti pticama.
+Započni izlet
+Ostanite na nasipima i koristite promatračnice. Sa suncem iza leđa vidjet ćete boje na vodi.
+Još vrlo aktivne. Pokušajte u šumama, živicama i uz obale.
+Zaustavi
+Prvo stanite i slušajte. Većina šumskih ptica čuje se prije nego što se vidi.
+Priča i povijest
+Ljeto: roditelji hrane mlade. Držite se dalje od gnijezda i kolonija.
+Čiope i kolibrići
+Recite nekome kamo idete, provjerite vrijeme i poštujte zaštićena područja.
+Najbolje doba dana. Ptice pjevaju i hrane se prije nego što se zrak zagrije.
+Popisi zemalja broje otvorene zapise od 2000. Ptica koja nedostaje ipak može živjeti ondje, a mjesta s mnogo promatrača imaju dulje popise.
+Stanište je tipično za pojedinu porodicu ptica. Pojedine vrste mogu se razlikovati.
+Ovaj tekst još ne postoji na vašem jeziku, pa se prikazuje na engleskom.
+Ugrožene vrste
+Drozdovi, muharice i čvorci
+Sjenice i grmuše
+Nedovoljno podataka
+Grad i selo
+Putujte s vodičem, ostanite daleko od kolonija i nikad ne zapriječite ptici put do mora.
+Jako vruće. Krenite u zoru, ponesite vodu i tražite blizu izvora.
+Video
+Osjetljiva
+Ćurlini i srodnici
+Pričekajte topli zrak kasno prijepodne, kada orlovi i supovi počinju jedriti. Vrijeme se brzo mijenja.
+Hodajte polako uz grmlje s prvim svjetlom. Grmuše pjevaju s najviših grančica.
+Promatrajte s rta ili palube trajekta. Vjetar prema kopnu približava morske ptice.
+Vrijeme za promatranje ptica
+Močvara
+Gdje i kada
+Vjetrovito. Tražite u zavjetrini brežuljaka i živica, a more gledajte sa sigurnog mjesta.
+Zima: patke, guske i ćurlini okupljaju se na jezerima i u deltama. Dani su kratki, počnite rano.
+Djetlići i tukani
+Vaš dnevnik ostaje na vašim uređajima. Nitko drugi ne može ga pročitati ako ga ne podijelite.

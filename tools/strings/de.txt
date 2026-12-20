@@ -1,0 +1,156 @@
+%@ Arten der Welt, offline
+Ein Vogel Ihres Landes für jeden Tag, mit seiner Geschichte.
+Über diesen Vogel
+Alle Vögel dieses Lebensraums
+Jeder Lebensraum
+Diesen Monat in Ihrer Nähe
+Herbst: Greifvögel, Störche und Watvögel ziehen in ihre Winterquartiere. Beobachten Sie Meerengen und Lagunen.
+Bestes Licht
+Jetzt bestes Licht
+Beste Monate
+Vogel des Tages
+Vögel
+Die Vögel fressen wieder und fliegen zu ihren Schlafplätzen. Beobachten Sie Seen und Schilf.
+Vögel, auf die Sie achten können
+Vögel, auf die Sie diesen Monat in Ihrem Land achten können.
+Vögel mit Geschichten
+Küste
+Kalt. Vögel brauchen ihre Energie, scheuchen Sie sie nicht auf. Eisfreies Wasser zieht viele an.
+Kommen Sie in den zwei Stunden vor Hochwasser, wenn sich Watvögel nah am Ufer sammeln.
+Gefährdungsstatus
+Länder
+Land
+Zählt bis zu den Stunden, in denen Vögel am aktivsten sind.
+Kraniche, Rallen und Trappen
+Bildnachweise
+Vom Aussterben bedroht
+Krähen, Würger und Pirole
+Kuckucke und Turakos
+Morgenkonzert
+Löschen
+Wüste
+Spielen Sie in der Brutzeit draußen keine Vogelstimmen ab. Das erschöpft die Vögel.
+Enten, Gänse und Schwäne
+Adler, Habichte und Falken
+Ausflug beenden
+Stark gefährdet
+Abendlicht
+Als Tabelle exportieren (CSV)
+Ausgestorben
+In der Natur ausgestorben
+Familie
+Familie und Status
+Favorit
+Favoriten
+Filter
+Finken, Ammern und Sperlinge
+Zuerst beschrieben von
+Wald
+Verletzten Vogel gefunden? Halten Sie ihn dunkel, warm und ruhig, füttern Sie ihn nicht und rufen Sie eine Wildtierstation an.
+Aus Wikipedia, CC BY-SA 4.0, gekürzt
+Gehen Sie beim ersten Licht los und beobachten Sie jede Wasserstelle. Nehmen Sie mehr Wasser mit, als Sie für nötig halten.
+Geht es hinaus? Starten Sie einen Ausflug und zählen Sie Vögel auf dem Sperrbildschirm.
+Gute Gewohnheiten
+Jetzt gut
+Gute Orte in diesem Land
+Gutes Wetter für Vögel. Bei leichtem Wind sind kleine Singvögel leicht zu finden.
+Wiesen und Felder
+Lappentaucher und Seetaucher
+Gruppe
+Möwen und Seeschwalben
+Lebensraum
+Lebensräume
+Stimme anhören
+Starker Regen. Eine Beobachtungshütte oder ein Fenster ist heute der beste Platz.
+Reiher, Störche und Pelikane
+Ich habe diesen Vogel gesehen
+Zur Jahreszeit
+In Ihrer Lebensliste
+Tagebuch
+Halten Sie Abstand. Wenn ein Vogel sein Verhalten ändert, sind Sie zu nah.
+Eisvögel, Bienenfresser und Wiedehopfe
+Lerchen und Schwalben
+Nicht gefährdet
+Lebensliste
+Achten Sie auf Eulen und Nachtschwalben. Leuchten Sie Vögel nicht an.
+Schauen Sie hoch zu alten Dächern, in Parks und Häfen. Sonntags früh ist es am ruhigsten.
+Karte
+Macchie und Gebüsch
+Mittag
+Monate mit Nachweisen
+Vormittag
+Gebirge
+Name in jeder Schreibweise oder wissenschaftlicher Name
+Namen in anderen Sprachen
+Potenziell gefährdet
+Nächste gute Orte
+Verraten Sie nie den genauen Ort eines Nests oder eines seltenen Brutvogels.
+Nächstes gutes Licht
+Nacht
+Nachtschwalben
+Keine Konten, keine Werbung, keine Analyse und kein Tracking. Ihr Ort, Ihr Tagebuch und Ihre Favoriten bleiben auf Ihren Geräten.
+Keine Vögel gefunden. Versuchen Sie es mit weniger Filtern.
+Noch keine Vögel. Öffnen Sie einen Vogel und tippen Sie auf „Ich habe diesen Vogel gesehen“.
+Keine offenen Nachweise: %@.
+Oft nachgewiesen
+In Karten öffnen
+Offenes Meer
+Ordnung
+Strauße, Kiwis und Verwandte
+Ausflug
+Eulen
+Papageien
+Rebhühner und Fasane
+Pinguine
+Foto
+Fotos, Töne und Videos wurden für diese App verkleinert oder gekürzt.
+Tauben
+Orte
+Polareis
+Diesen Monat anwesend
+Selten nachgewiesen
+Nachgewiesen: %@
+Regelmäßig nachgewiesen
+Verwandte Vögel
+Suchen Sie Zaunpfähle und Drähte ab und bleiben Sie auf dem Weg. Viele Vögel brüten hier am Boden.
+Seevögel
+Alle anzeigen
+Wieder gesehen
+Schauer. Gehen Sie hinaus, sobald der Regen aufhört, dann kommen die Vögel zum Fressen.
+Kleine Vögel ruhen. Suchen Sie den Himmel nach Greifvögeln ab oder setzen Sie sich ans Wasser.
+Singvögel der Tropen und des Südens
+Arten: %@
+Frühling: Zugvögel kehren zurück und die Männchen singen. Inseln und Kaps können sich über Nacht mit Vögeln füllen.
+Ausflug starten
+Bleiben Sie auf den Deichen und nutzen Sie die Beobachtungshütten. Mit der Sonne im Rücken sehen Sie die Farben auf dem Wasser.
+Noch sehr aktiv. Versuchen Sie es an Wäldern, Hecken und Ufern.
+Stopp
+Bleiben Sie stehen und hören Sie zuerst. Die meisten Waldvögel hört man, bevor man sie sieht.
+Geschichte und Sage
+Sommer: Die Eltern füttern ihre Jungen. Halten Sie sich von Nestern und Kolonien fern.
+Segler und Kolibris
+Sagen Sie jemandem, wohin Sie gehen, prüfen Sie das Wetter und achten Sie Schutzgebiete.
+Die beste Zeit des Tages. Vögel singen und fressen, bevor die Luft warm wird.
+Die Länderlisten zählen offene Nachweise seit 2000. Ein fehlender Vogel kann dort trotzdem leben, und Orte mit vielen Beobachtern haben längere Listen.
+Angegeben ist der typische Lebensraum der Vogelfamilie. Einzelne Arten können abweichen.
+Diesen Text gibt es noch nicht in Ihrer Sprache, darum erscheint er auf Englisch.
+Bedrohte Arten
+Drosseln, Fliegenschnäpper und Stare
+Meisen und Grasmücken
+Zu wenige Daten
+Stadt und Dorf
+Reisen Sie mit einer Führung, bleiben Sie weit weg von Kolonien und versperren Sie nie einem Vogel den Weg zum Meer.
+Sehr heiß. Gehen Sie im Morgengrauen, nehmen Sie Wasser mit und suchen Sie an Quellen.
+Video
+Gefährdet
+Watvögel
+Warten Sie auf warme Luft am späten Vormittag, wenn Adler und Geier zu kreisen beginnen. Das Wetter ändert sich schnell.
+Gehen Sie beim ersten Licht langsam am Rand der Büsche entlang. Grasmücken singen von den obersten Zweigen.
+Beobachten Sie von einer Landspitze oder einem Fährdeck aus. Auflandiger Wind bringt Seevögel näher.
+Wetter zum Vogelbeobachten
+Feuchtgebiet
+Wo und wann
+Windig. Suchen Sie auf der geschützten Seite von Hügeln und Hecken, und beobachten Sie das Meer von einem sicheren Platz.
+Winter: Enten, Gänse und Watvögel sammeln sich auf Seen und in Deltas. Die Tage sind kurz, brechen Sie früh auf.
+Spechte und Tukane
+Ihr Tagebuch bleibt auf Ihren Geräten. Niemand sonst kann es lesen, wenn Sie es nicht teilen.

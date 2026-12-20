@@ -1,0 +1,9 @@
+# Fails when a tracking kit, a third-party package or another network address appears in the source.
+name: Privacy and licence gate
+on: [push, pull_request]
+jobs:
+  audit:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ALLOW_ANY_DISK=1 bash scripts/audit.sh

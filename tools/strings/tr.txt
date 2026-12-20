@@ -1,0 +1,156 @@
+Dünya kuş türleri: %@, çevrimdışı
+Her gün için ülkenizden bir kuş ve hikâyesi.
+Bu kuş hakkında
+Bu yaşam alanındaki tüm kuşlar
+Herhangi bir yaşam alanı
+Bu ay yakınınızda
+Sonbahar: yırtıcılar, leylekler ve kıyı kuşları kışlama alanlarına göçer. Boğazları ve lagünleri izleyin.
+En iyi ışık
+Şimdi en iyi ışık
+En iyi aylar
+Günün kuşu
+Kuşlar
+Kuşlar yeniden beslenir ve tüneklerine uçar. Gölleri ve sazlıkları izleyin.
+Aranacak kuşlar
+Bu ay ülkenizde aranacak kuşlar.
+Hikâyesi olan kuşlar
+Kıyı
+Soğuk. Kuşların enerjisine ihtiyacı var, onları ürkütmeyin. Donmamış su birçoğunu çeker.
+Kıyı kuşlarının kıyıya yakın toplandığı, gelgit yükselmeden önceki iki saatte gelin.
+Korunma durumu
+Ülkeler
+Ülke
+Kuşların en hareketli olduğu saatlere geri sayar.
+Turnalar, su tavukları ve toylar
+Emeği geçenler
+Kritik tehlikede
+Kargalar, örümcek kuşları ve sarıasmalar
+Guguk kuşları ve turakolar
+Şafak korosu
+Sil
+Çöl
+Üreme döneminde dışarıda kuş sesi çalmayın. Bu, kuşları yorar.
+Ördekler, kazlar ve kuğular
+Kartallar, atmacalar ve doğanlar
+Geziyi bitir
+Tehlikede
+Akşam ışığı
+Tablo olarak dışa aktar (CSV)
+Tükenmiş
+Doğada tükenmiş
+Familya
+Familya ve durum
+Favori
+Favoriler
+Filtreler
+İspinozlar, kirazkuşları ve serçeler
+İlk tanımlayan
+Orman
+Yaralı bir kuş mu buldunuz? Karanlık, sıcak ve sessiz bir yerde tutun, beslemeyin ve bir yaban hayatı kurtarma merkezini arayın.
+Vikipedi’den, CC BY-SA 4.0, kısaltılmış
+İlk ışıkta çıkın ve her su kenarını izleyin. Gerekli sandığınızdan daha çok su alın.
+Dışarı mı çıkıyorsunuz? Bir gezi başlatın ve kilit ekranında kuş sayın.
+İyi alışkanlıklar
+Şimdi uygun
+Bu ülkedeki iyi yerler
+Kuşlar için iyi hava. Hafif rüzgârda küçük ötücüleri bulmak kolaydır.
+Çayırlar ve tarlalar
+Batağanlar ve dalgıçlar
+Grup
+Martılar ve sumrular
+Yaşam alanı
+Yaşam alanları
+Sesini dinleyin
+Şiddetli yağmur. Bugün en iyi yer bir gözlem kulübesi ya da pencere.
+Balıkçıllar, leylekler ve pelikanlar
+Bu kuşu gördüm
+Mevsiminde
+Yaşam listenizde
+Günlük
+Uzak durun. Bir kuş davranışını değiştiriyorsa çok yakınsınız.
+Yalıçapkınları, arıkuşları ve ibibikler
+Tarla kuşları ve kırlangıçlar
+Asgari endişe
+Yaşam listesi
+Baykuşları ve çobanaldatanları dinleyin. Kuşlara ışık tutmayın.
+Eski çatılara, parklara ve limanlara bakın. En sakin zaman pazar sabahının erken saatleridir.
+Harita
+Maki ve çalılık
+Öğle
+Kaydedildiği aylar
+Sabah
+Dağ
+Herhangi bir yazımla ad ya da bilimsel ad
+Diğer dillerdeki adlar
+Tehdide yakın
+En yakın iyi yerler
+Bir yuvanın ya da üreyen nadir bir kuşun tam yerini asla paylaşmayın.
+Sonraki iyi ışık
+Gece
+Çobanaldatanlar
+Hesap yok, reklam yok, analiz yok, izleme yok. Yeriniz, günlüğünüz ve favorileriniz aygıtlarınızda kalır.
+Kuş bulunamadı. Daha az filtreyle deneyin.
+Henüz kuş yok. Bir kuşu açın ve “Bu kuşu gördüm” düğmesine dokunun.
+Açık kaydı olmayan: %@.
+Sık kaydedilir
+Harita’da aç
+Açık deniz
+Takım
+Devekuşları, kiviler ve akrabaları
+Gezi
+Baykuşlar
+Papağanlar
+Keklikler ve sülünler
+Penguenler
+Fotoğraf
+Fotoğraflar, sesler ve videolar bu uygulama için küçültüldü ya da kısaltıldı.
+Güvercinler ve kumrular
+Yerler
+Kutup buzu
+Bu ay bulunur
+Nadiren kaydedilir
+Kaydı olan: %@
+Düzenli kaydedilir
+Akraba kuşlar
+Direkleri ve telleri tarayın, patikada kalın. Burada birçok kuş yerde yuva yapar.
+Deniz kuşları
+Tümünü gör
+Yeniden görüldü
+Sağanak. Yağmur durur durmaz çıkın, kuşlar o zaman beslenmeye çıkar.
+Küçük kuşlar dinlenir. Gökyüzünde süzülen yırtıcıları arayın ya da su kenarına oturun.
+Tropiklerin ve güneyin ötücüleri
+Türler: %@
+İlkbahar: göçmenler döner, erkekler öter. Adalar ve burunlar bir gecede kuşlarla dolabilir.
+Gezi başlat
+Setlerde kalın ve gözlem kulübelerini kullanın. Güneş arkanızdayken sudaki renkleri görürsünüz.
+Hâlâ çok hareketliler. Ormanları, çitleri ve kıyıları deneyin.
+Durdur
+Önce durun ve dinleyin. Orman kuşlarının çoğu görülmeden önce duyulur.
+Hikâye ve tarih
+Yaz: anne babalar yavrularını besler. Yuvalardan ve kolonilerden uzak durun.
+Ebabiller ve sinekkuşları
+Nereye gittiğinizi birine söyleyin, havaya bakın ve korunan alanlara saygı gösterin.
+Günün en iyi zamanı. Kuşlar hava ısınmadan önce öter ve beslenir.
+Ülke listeleri 2000 yılından beri olan açık kayıtları sayar. Eksik bir kuş yine de orada yaşayabilir; gözlemcisi çok olan yerlerin listeleri daha uzundur.
+Yaşam alanı her kuş familyası için tipik olandır. Tek tek türler farklı olabilir.
+Bu metin henüz dilinizde yok, bu yüzden İngilizce gösteriliyor.
+Tehdit altındaki türler
+Ardıçlar, sinekkapanlar ve sığırcıklar
+Baştankaralar ve ötleğenler
+Yetersiz veri
+Kent ve köy
+Rehberle gezin, kolonilerden uzak durun ve bir kuşun denize giden yolunu asla kapatmayın.
+Çok sıcak. Şafakta çıkın, su alın ve pınarların yakınına bakın.
+Video
+Hassas
+Kıyı kuşları
+Kartalların ve akbabaların süzülmeye başladığı geç sabahın sıcak havasını bekleyin. Hava çabuk değişir.
+İlk ışıkta çalıların kenarında yavaş yürüyün. Ötleğenler en üst dallardan öter.
+Bir burundan ya da feribot güvertesinden izleyin. Kıyıya esen rüzgâr deniz kuşlarını yaklaştırır.
+Kuş gözlemi için hava
+Sulak alan
+Nerede ve ne zaman
+Rüzgârlı. Tepelerin ve çitlerin kuytu yanına bakın, denizi güvenli bir yerden izleyin.
+Kış: ördekler, kazlar ve kıyı kuşları göllerde ve deltalarda toplanır. Günler kısadır, erken başlayın.
+Ağaçkakanlar ve tukanlar
+Günlüğünüz aygıtlarınızda kalır. Siz paylaşmadıkça başka kimse okuyamaz.

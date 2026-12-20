@@ -1,0 +1,156 @@
+Pasaules sugas: %@, bez interneta
+Katrai dienai putns no jūsu valsts ar savu stāstu.
+Par šo putnu
+Visi šīs dzīvotnes putni
+Jebkura dzīvotne
+Jūsu tuvumā šomēnes
+Rudens: plēsīgie putni, stārķi un bridējputni dodas uz ziemošanas vietām. Vērojiet jūras šaurumus un lagūnas.
+Labākā gaisma
+Labākā gaisma tagad
+Labākie mēneši
+Dienas putns
+Putni
+Putni atkal barojas un lido uz naktsmītnēm. Vērojiet ezerus un niedrājus.
+Meklējamie putni
+Putni, ko šomēnes meklēt savā valstī.
+Putni ar stāstiem
+Piekraste
+Auksts. Putniem vajadzīga enerģija, tāpēc netraucējiet tos. Neaizsalis ūdens pievilina daudzus.
+Nāciet divas stundas pirms paisuma, kad bridējputni pulcējas tuvu krastam.
+Aizsardzības statuss
+Valstis
+Valsts
+Skaita laiku līdz stundām, kad putni ir visaktīvākie.
+Dzērves, dumbrvistiņas un sīgas
+Autori
+Kritiski apdraudēta
+Vārnas, čakstes un vālodzes
+Dzeguzes un turako
+Rīta koris
+Dzēst
+Tuksnesis
+Ligzdošanas laikā neatskaņojiet putnu balsis brīvā dabā. Tas putnus nogurdina.
+Pīles, zosis un gulbji
+Ērgļi, vanagi un piekūni
+Beigt pastaigu
+Apdraudēta
+Vakara gaisma
+Eksportēt kā tabulu (CSV)
+Izmirusi
+Savvaļā izmirusi
+Dzimta
+Dzimta un statuss
+Izlase
+Izlases putni
+Filtri
+Žubītes, stērstes un zvirbuļi
+Pirmoreiz aprakstīja
+Mežs
+Atradāt savainotu putnu? Turiet to tumsā, siltumā un mierā, nebarojiet un zvaniet savvaļas dzīvnieku glābšanas centram.
+No Vikipēdijas, CC BY-SA 4.0, saīsināts
+Dodieties ar pirmo gaismu un vērojiet jebkuru ūdeni. Ņemiet līdzi vairāk ūdens, nekā šķiet vajadzīgs.
+Ejat ārā? Sāciet pastaigu un skaitiet putnus bloķēšanas ekrānā.
+Labi ieradumi
+Tagad piemērots
+Labas vietas šajā valstī
+Labs laiks putniem. Vājā vējā mazos dziedātājputnus ir viegli atrast.
+Pļavas un lauki
+Dūkuri un gārgales
+Grupa
+Kaijas un zīriņi
+Dzīvotne
+Dzīvotnes
+Klausieties tā balsi
+Stiprs lietus. Šodien labākā vieta ir slēpnis vai logs.
+Gārņi, stārķi un pelikāni
+Es redzēju šo putnu
+Sezonā
+Jūsu dzīves sarakstā
+Dienasgrāmata
+Ievērojiet attālumu. Ja putns maina uzvedību, esat pārāk tuvu.
+Zivju dzenīši, bišu dzeņi un pupuķi
+Cīruļi un bezdelīgas
+Nav apdraudēta
+Dzīves saraksts
+Klausieties pūces un lēļus. Nespīdiniet gaismu uz putniem.
+Skatieties augšup uz veciem jumtiem, parkos un ostās. Visklusāk ir agrā svētdienas rītā.
+Karte
+Makija un krūmāji
+Pusdienlaiks
+Mēneši, kad tas novērots
+Priekšpusdiena
+Kalni
+Nosaukums ar garumzīmēm vai bez tām, vai zinātniskais nosaukums
+Nosaukumi citās valodās
+Gandrīz apdraudēta
+Tuvākās labās vietas
+Nekad neizpaudiet precīzu ligzdas vai reta ligzdotāja vietu.
+Nākamā labā gaisma
+Nakts
+Lēļi
+Bez kontiem, reklāmām, analītikas un izsekošanas. Jūsu vieta, dienasgrāmata un izlase paliek jūsu ierīcēs.
+Putni nav atrasti. Mēģiniet ar mazāk filtriem.
+Putnu vēl nav. Atveriet putnu un pieskarieties „Es redzēju šo putnu”.
+Bez atvērtiem ierakstiem: %@.
+Novērots bieži
+Atvērt Kartēs
+Atklāta jūra
+Kārta
+Strausi, kivi un to radinieki
+Pastaiga
+Pūces
+Papagaiļi
+Irbes un fazāni
+Pingvīni
+Foto
+Foto, skaņas un video šai lietotnei ir samazināti vai saīsināti.
+Baloži
+Vietas
+Polārais ledus
+Sastopams šomēnes
+Novērots reti
+Ar novērojumiem: %@
+Novērots regulāri
+Radniecīgi putni
+Pārlūkojiet stabus un vadus un palieciet uz takas. Daudzi putni šeit ligzdo uz zemes.
+Jūras putni
+Rādīt visus
+Redzēts atkal
+Lietusgāzes. Dodieties ārā, tiklīdz lietus beidzas, jo tad putni iznāk baroties.
+Mazie putni atpūšas. Meklējiet debesīs planējošus plēsējus vai apsēdieties pie ūdens.
+Tropu un dienvidu dziedātājputni
+Sugas: %@
+Pavasaris: gājputni atgriežas un tēviņi dzied. Salas un zemesragi vienā naktī var piepildīties ar putniem.
+Sākt pastaigu
+Palieciet uz dambjiem un izmantojiet slēpņus. Ja saule ir aiz muguras, redzēsiet krāsas uz ūdens.
+Joprojām ļoti aktīvi. Mēģiniet mežos, dzīvžogos un krastos.
+Apturēt
+Vispirms apstājieties un klausieties. Lielāko daļu meža putnu dzird, pirms tos ierauga.
+Stāsts un vēsture
+Vasara: vecāki baro mazuļus. Turieties tālāk no ligzdām un kolonijām.
+Svīres un kolibri
+Pasakiet kādam, kurp dodaties, pārbaudiet laiku un cieniet aizsargājamās teritorijas.
+Dienas labākais laiks. Putni dzied un barojas, pirms gaiss sasilst.
+Valstu saraksti skaita atvērtos ierakstus kopš 2000. gada. Trūkstošs putns tur tomēr var dzīvot, un vietām ar daudziem vērotājiem saraksti ir garāki.
+Dzīvotne ir raksturīgā katrai putnu dzimtai. Atsevišķas sugas var atšķirties.
+Šī teksta vēl nav jūsu valodā, tāpēc tas rādīts angliski.
+Apdraudētas sugas
+Strazdi, mušķērāji un mājas strazdi
+Zīlītes un ķauķi
+Pārāk maz datu
+Pilsēta un ciems
+Ceļojiet ar gidu, turieties tālu no kolonijām un nekad neaizšķērsojiet putnam ceļu uz jūru.
+Ļoti karsts. Dodieties rītausmā, ņemiet ūdeni un meklējiet pie avotiem.
+Video
+Jutīga
+Bridējputni
+Sagaidiet silto gaisu vēlā rītā, kad ērgļi un grifi sāk planēt. Laiks mainās ātri.
+Ejiet lēnām gar krūmiem pirmajā gaismā. Ķauķi dzied no augstākajiem zariem.
+Vērojiet no zemesraga vai prāmja klāja. Vējš krasta virzienā atnes jūras putnus tuvāk.
+Laiks putnu vērošanai
+Mitrājs
+Kur un kad
+Vējains. Meklējiet pakalnu un dzīvžogu aizvēja pusē un vērojiet jūru no drošas vietas.
+Ziema: pīles, zosis un bridējputni pulcējas ezeros un deltās. Dienas ir īsas, sāciet agri.
+Dzeņi un tukāni
+Jūsu dienasgrāmata paliek jūsu ierīcēs. Neviens cits to nevar izlasīt, ja vien ar to nedalāties.

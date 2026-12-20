@@ -1,0 +1,156 @@
+Pasaulio rūšys: %@, be interneto
+Kiekvienai dienai jūsų šalies paukštis su savo istorija.
+Apie šį paukštį
+Visi šios buveinės paukščiai
+Bet kuri buveinė
+Netoli jūsų šį mėnesį
+Ruduo: plėšrieji paukščiai, gandrai ir tilvikai traukia į žiemavietes. Stebėkite sąsiaurius ir lagūnas.
+Geriausia šviesa
+Geriausia šviesa dabar
+Geriausi mėnesiai
+Dienos paukštis
+Paukščiai
+Paukščiai vėl maitinasi ir skrenda į nakvynės vietas. Stebėkite ežerus ir nendrynus.
+Ieškomi paukščiai
+Paukščiai, kurių šį mėnesį verta ieškoti jūsų šalyje.
+Paukščiai su istorijomis
+Pakrantė
+Šalta. Paukščiams reikia energijos, tad nebaidykite jų. Neužšalęs vanduo pritraukia daugelį.
+Ateikite likus dviem valandoms iki potvynio, kai tilvikai renkasi arti kranto.
+Apsaugos būklė
+Šalys
+Šalis
+Skaičiuoja laiką iki valandų, kai paukščiai aktyviausi.
+Gervės, vištelės ir einiai
+Autoriai
+Ties išnykimo riba
+Varnos, medšarkės ir volungės
+Gegutės ir turakai
+Ryto choras
+Ištrinti
+Dykuma
+Perėjimo metu neleiskite paukščių balsų lauke. Tai juos išsekina.
+Antys, žąsys ir gulbės
+Ereliai, vanagai ir sakalai
+Baigti išvyką
+Nykstanti
+Vakaro šviesa
+Eksportuoti kaip lentelę (CSV)
+Išnykusi
+Išnykusi gamtoje
+Šeima
+Šeima ir būklė
+Mėgstamas
+Mėgstami
+Filtrai
+Kikiliai, startos ir žvirbliai
+Pirmasis aprašė
+Miškas
+Radote sužeistą paukštį? Laikykite jį tamsoje, šiltai ir ramiai, nemaitinkite ir skambinkite laukinių gyvūnų globos centrui.
+Iš Vikipedijos, CC BY-SA 4.0, sutrumpinta
+Eikite su pirmąja šviesa ir stebėkite bet kokį vandenį. Pasiimkite daugiau vandens, nei manote, kad reikia.
+Einate į lauką? Pradėkite išvyką ir skaičiuokite paukščius užrakinimo ekrane.
+Geri įpročiai
+Dabar tinka
+Geros vietos šioje šalyje
+Geras oras paukščiams. Pučiant silpnam vėjui mažus giesmininkus rasti lengva.
+Pievos ir laukai
+Kragai ir narai
+Grupė
+Kirai ir žuvėdros
+Buveinė
+Buveinės
+Pasiklausykite balso
+Smarkus lietus. Šiandien geriausia vieta yra slėptuvė arba langas.
+Garniai, gandrai ir pelikanai
+Mačiau šį paukštį
+Sezono metu
+Jūsų gyvenimo sąraše
+Dienoraštis
+Laikykitės atstumo. Jei paukštis pakeičia elgesį, esate per arti.
+Tulžiai, bitininkai ir kukučiai
+Vieversiai ir kregždės
+Nekelianti susirūpinimo
+Gyvenimo sąrašas
+Klausykitės pelėdų ir lėlių. Nešvieskite į paukščius.
+Žvelkite aukštyn į senus stogus, parkuose ir uostuose. Ramiausia ankstyvą sekmadienio rytą.
+Žemėlapis
+Makija ir krūmynai
+Vidurdienis
+Mėnesiai, kai jis stebimas
+Priešpietė
+Kalnai
+Pavadinimas su lietuviškomis raidėmis ar be jų arba mokslinis pavadinimas
+Pavadinimai kitomis kalbomis
+Arti grėsmės
+Artimiausios geros vietos
+Niekada neskelbkite tikslios lizdo ar reto perinčio paukščio vietos.
+Kita gera šviesa
+Naktis
+Lėliai
+Jokių paskyrų, reklamos, analizės ir sekimo. Jūsų vieta, dienoraštis ir mėgstami lieka jūsų įrenginiuose.
+Paukščių nerasta. Bandykite su mažiau filtrų.
+Paukščių dar nėra. Atverkite paukštį ir palieskite „Mačiau šį paukštį“.
+Be atvirų įrašų: %@.
+Stebimas dažnai
+Atverti Žemėlapiuose
+Atvira jūra
+Būrys
+Stručiai, kiviai ir giminaičiai
+Išvyka
+Pelėdos
+Papūgos
+Kurapkos ir fazanai
+Pingvinai
+Nuotrauka
+Nuotraukos, garsai ir vaizdo įrašai šiai programai sumažinti arba sutrumpinti.
+Balandžiai ir purpleliai
+Vietos
+Poliarinis ledas
+Aptinkamas šį mėnesį
+Stebimas retai
+Su stebėjimais: %@
+Stebimas reguliariai
+Giminingi paukščiai
+Apžiūrėkite stulpelius ir laidus ir likite ant tako. Daug paukščių čia peri ant žemės.
+Jūrų paukščiai
+Rodyti visus
+Matytas vėl
+Trumpas lietus. Eikite laukan, kai tik nustos lyti, nes paukščiai išskrenda maitintis.
+Maži paukščiai ilsisi. Ieškokite danguje sklandančių plėšrūnų arba atsisėskite prie vandens.
+Tropikų ir pietų giesmininkai
+Rūšys: %@
+Pavasaris: migrantai grįžta, o patinai gieda. Salos ir kyšuliai per naktį gali prisipildyti paukščių.
+Pradėti išvyką
+Likite ant pylimų ir naudokitės slėptuvėmis. Kai saulė už nugaros, matysite spalvas ant vandens.
+Vis dar labai aktyvūs. Bandykite miškus, gyvatvores ir krantus.
+Stabdyti
+Pirmiausia sustokite ir klausykitės. Dauguma miško paukščių girdimi anksčiau, nei pamatomi.
+Pasakojimas ir istorija
+Vasara: tėvai maitina jauniklius. Laikykitės atokiai nuo lizdų ir kolonijų.
+Čiurliai ir kolibriai
+Pasakykite kam nors, kur einate, patikrinkite orą ir gerbkite saugomas teritorijas.
+Geriausias dienos metas. Paukščiai gieda ir maitinasi, kol oras nesušilo.
+Šalių sąrašuose skaičiuojami atviri įrašai nuo 2000 metų. Trūkstamas paukštis vis tiek gali ten gyventi, o vietose, kur daug stebėtojų, sąrašai ilgesni.
+Buveinė nurodyta būdinga paukščių šeimai. Atskiros rūšys gali skirtis.
+Šio teksto dar nėra jūsų kalba, todėl jis rodomas angliškai.
+Nykstančios rūšys
+Strazdai, musinukės ir varnėnai
+Zylės ir devynbalsės
+Per mažai duomenų
+Miestas ir kaimas
+Keliaukite su gidu, laikykitės toli nuo kolonijų ir niekada neužstokite paukščiui kelio į jūrą.
+Labai karšta. Eikite auštant, pasiimkite vandens ir ieškokite prie šaltinių.
+Vaizdo įrašas
+Pažeidžiama
+Tilvikai
+Palaukite šilto vėlyvo ryto oro, kai ereliai ir grifai ima sklandyti. Oras greitai keičiasi.
+Lėtai eikite palei krūmus su pirmąja šviesa. Devynbalsės gieda nuo aukščiausių šakelių.
+Stebėkite nuo kyšulio ar kelto denio. Vėjas į krantą priartina jūrų paukščius.
+Oras paukščiams stebėti
+Šlapynė
+Kur ir kada
+Vėjuota. Ieškokite užuovėjoje už kalvų ir gyvatvorių, o jūrą stebėkite iš saugios vietos.
+Žiema: antys, žąsys ir tilvikai renkasi ežeruose ir deltose. Dienos trumpos, pradėkite anksti.
+Geniai ir tukanai
+Jūsų dienoraštis lieka jūsų įrenginiuose. Niekas kitas negali jo perskaityti, nebent pasidalysite.
