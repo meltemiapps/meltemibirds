@@ -1,0 +1,23 @@
+1. PURPOSE AND AUDIENCE
+Meltemi Birds is a free, open-source (GNU GPLv3) field guide to every bird species of the world, for birdwatchers, walkers and anyone curious about birds. It works offline: all 11,227 species, photos, sounds, videos and maps are inside the app. It also has bird stories, birding places, advice, a journal, widgets, a Live Activity and an Apple Watch app.
+
+2. HOW TO TEST
+No account or sign-in is needed.
+1. Today: the app opens on Greece, so location access is not needed. Tap the country to choose another. "Use my location" asks for location access (When In Use) and reads it once.
+2. Birds: search any name, open a group, or tap "Birds with stories". A bird page has the photo with its credit, the story, a sound or video where available, and where and when the bird is recorded.
+3. Places: good birding places with their best months, and advice for each habitat.
+4. Journal: tap "Start an outing" to start a Live Activity on the Lock Screen, then log a bird from its page with "Seen".
+5. Settings: language, the optional weather forecast (off by default), privacy statement, sources and licence.
+6. Widgets: search for Meltemi Birds in the Home Screen or Lock Screen widget gallery.
+7. Apple Watch: today, best light, quick log and journal.
+
+3. EXTERNAL SERVICES
+MET Norway (api.met.no), a public weather service, only if the user turns on the forecast in Settings. The app sends the chosen position rounded to about a kilometre. Links to Wikipedia, Wikimedia Commons and Apple Maps open only when tapped. There are no servers of ours and no third-party code. Apple frameworks: SwiftUI, CoreLocation, WidgetKit, ActivityKit, AppIntents, AVFoundation, AVKit, WatchConnectivity.
+
+4. REGIONAL DIFFERENCES
+None. The app works the same in every region offered.
+
+5. REGULATED INDUSTRY / THIRD-PARTY MATERIAL
+Not applicable. Species lists, names, photos, sounds and videos come from open sources (IOC World Bird List CC BY 3.0, Wikidata CC0, GBIF, Wikimedia Commons under free licences), and each item shows its author and licence in the app. Forecast data is used under CC BY 4.0 with credit. The stories are our own text.
+
+No accounts, no In-App Purchases, no paid features and no user-generated content shared with other users.

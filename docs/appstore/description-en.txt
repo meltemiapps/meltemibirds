@@ -1,0 +1,28 @@
+Every bird species of the world, on your iPhone, iPad and Apple Watch, with no internet needed. Meltemi Birds is a field guide, a storybook and a birding journal in one, in Aegean glass. It is free, open source and completely private.
+
+ALL THE BIRDS OF THE WORLD
+All 11,227 species of the IOC World Bird List, sorted into 25 groups and 10 habitats, with names in up to 36 languages. Nearly 10,000 free photos, with bird voices and short videos for many of them. Search by any name, in any spelling, or by the scientific name.
+
+BY COUNTRY AND BY MONTH
+Choose any of 250 countries, or use your location once. See which birds are recorded there, and which are around you this month.
+
+BIRD OF THE DAY AND THE BEST LIGHT
+A bird of your country for every day, with its story, and the best light for watching, worked out on your device from the sun.
+
+STORIES AND HISTORY
+53 birds with their myths, history and meaning, from Alcyone and the kingfisher to the owl of Athena, in English and Greek.
+
+PLACES AND ADVICE
+64 good birding places with their best months and the birds to look for. Advice for every habitat, for the weather and for watching birds without disturbing them. An optional forecast from MET Norway, off until you turn it on.
+
+JOURNAL
+Log what you see, keep a life list and favourites, and start an outing that follows you on the Lock Screen and in the Dynamic Island. Export your list as a table.
+
+WIDGETS AND APPLE WATCH
+Bird of the day and best-light widgets for the Home Screen and Lock Screen, and an Apple Watch app with complications.
+
+36 LANGUAGES
+English, Greek and 34 more European languages. The app follows your device, or you can choose in Settings.
+
+PRIVATE AND OPEN
+No account, no analytics, no adverts, no tracking and no data collection. Meltemi Birds is free software under the GNU GPL version 3, built on open data from the IOC World Bird List, Wikidata, GBIF and Wikimedia Commons. The author and licence of every photo, sound and video are shown on each bird's page.
