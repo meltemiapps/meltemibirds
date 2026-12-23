@@ -1,12 +1,15 @@
+SCREEN RECORDING
+Attached: a 96-second recording of TestFlight build 1.0.0 (1) on a physical iPhone running the latest iOS, showing Today, choosing a country, search, a bird page with its story, Places, an outing on the Journal, and Settings with the forecast and privacy.
+
 1. PURPOSE AND AUDIENCE
 Meltemi Birds is a free, open-source (GNU GPLv3) field guide to every bird species of the world, for birdwatchers, walkers and anyone curious about birds. It works offline: all 11,227 species, photos, sounds, videos and maps are inside the app. It also has bird stories, birding places, advice, a journal, widgets, a Live Activity and an Apple Watch app.
 
 2. HOW TO TEST
 No account or sign-in is needed.
-1. Today: the app opens on Greece, so location access is not needed. Tap the country to choose another. "Use my location" asks for location access (When In Use) and reads it once.
+1. Today: the app opens on the country of the device region, so location access is not needed. Tap the country to choose another. "Use my location" asks for location access (When In Use) and reads it once.
 2. Birds: search any name, open a group, or tap "Birds with stories". A bird page has the photo with its credit, the story, a sound or video where available, and where and when the bird is recorded.
 3. Places: good birding places with their best months, and advice for each habitat.
-4. Journal: tap "Start an outing" to start a Live Activity on the Lock Screen, then log a bird from its page with "Seen".
+4. Journal: tap "Start an outing" to start a Live Activity on the Lock Screen, then log a bird from its page with "I saw this bird".
 5. Settings: language, the optional weather forecast (off by default), privacy statement, sources and licence.
 6. Widgets: search for Meltemi Birds in the Home Screen or Lock Screen widget gallery.
 7. Apple Watch: today, best light, quick log and journal.
