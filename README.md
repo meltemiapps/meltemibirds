@@ -1,5 +1,9 @@
 # Meltemi Birds
 
+<a href="https://apps.apple.com/app/id6849900024"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
+
+Website: [meltemiapps.co.uk/meltemi-birds](https://meltemiapps.co.uk/meltemi-birds/)
+
 [![Licence: GPL v3+](https://img.shields.io/badge/licence-GPLv3%2B-0E4A6E.svg)](LICENSE)
 
 Every bird species of the world for iPhone, iPad and Apple Watch, offline. Names, groups, photos, voices, where and when each bird is recorded, and the stories people have told about them. It collects nothing ([PRIVACY.md](PRIVACY.md)).
